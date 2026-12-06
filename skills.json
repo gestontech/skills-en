@@ -1,0 +1,1073 @@
+{
+  "count": 178,
+  "skills": [
+    {
+      "name": "agent-context",
+      "category": "agents",
+      "description": "Give the right context. Category: AI agents & prompting.",
+      "path": "skills/agents/agent-context/SKILL.md"
+    },
+    {
+      "name": "agent-debugging",
+      "category": "agents",
+      "description": "Debug with method. Category: AI agents & prompting.",
+      "path": "skills/agents/agent-debugging/SKILL.md"
+    },
+    {
+      "name": "agent-documentation",
+      "category": "agents",
+      "description": "Document for the next agent. Category: AI agents & prompting.",
+      "path": "skills/agents/agent-documentation/SKILL.md"
+    },
+    {
+      "name": "agent-guardrails",
+      "category": "agents",
+      "description": "Limit the risks. Category: AI agents & prompting.",
+      "path": "skills/agents/agent-guardrails/SKILL.md"
+    },
+    {
+      "name": "agent-tools",
+      "category": "agents",
+      "description": "Choose tools carefully. Category: AI agents & prompting.",
+      "path": "skills/agents/agent-tools/SKILL.md"
+    },
+    {
+      "name": "agent-written-tests",
+      "category": "agents",
+      "description": "Have agents write useful tests. Category: AI agents & prompting.",
+      "path": "skills/agents/agent-written-tests/SKILL.md"
+    },
+    {
+      "name": "ai-code-review",
+      "category": "agents",
+      "description": "Review generated code. Category: AI agents & prompting.",
+      "path": "skills/agents/ai-code-review/SKILL.md"
+    },
+    {
+      "name": "clear-prompts",
+      "category": "agents",
+      "description": "Write good requests. Category: AI agents & prompting.",
+      "path": "skills/agents/clear-prompts/SKILL.md"
+    },
+    {
+      "name": "context-budget",
+      "category": "agents",
+      "description": "Spend context wisely. Category: AI agents & prompting.",
+      "path": "skills/agents/context-budget/SKILL.md"
+    },
+    {
+      "name": "mcp-server-basics",
+      "category": "agents",
+      "description": "Build a small MCP server. Category: AI agents & prompting.",
+      "path": "skills/agents/mcp-server-basics/SKILL.md"
+    },
+    {
+      "name": "model-selection",
+      "category": "agents",
+      "description": "Pick the right model for the job. Category: AI agents & prompting.",
+      "path": "skills/agents/model-selection/SKILL.md"
+    },
+    {
+      "name": "plan-before-code",
+      "category": "agents",
+      "description": "Plan before writing. Category: AI agents & prompting.",
+      "path": "skills/agents/plan-before-code/SKILL.md"
+    },
+    {
+      "name": "prompt-evals",
+      "category": "agents",
+      "description": "Test your prompts and skills. Category: AI agents & prompting.",
+      "path": "skills/agents/prompt-evals/SKILL.md"
+    },
+    {
+      "name": "small-commits",
+      "category": "agents",
+      "description": "A clean history. Category: AI agents & prompting.",
+      "path": "skills/agents/small-commits/SKILL.md"
+    },
+    {
+      "name": "subagent-delegation",
+      "category": "agents",
+      "description": "Delegate to subagents well. Category: AI agents & prompting.",
+      "path": "skills/agents/subagent-delegation/SKILL.md"
+    },
+    {
+      "name": "anti-spam",
+      "category": "bots",
+      "description": "Protect against abuse. Category: Bots & messaging.",
+      "path": "skills/bots/anti-spam/SKILL.md"
+    },
+    {
+      "name": "bot-commands",
+      "category": "bots",
+      "description": "Clear commands. Category: Bots & messaging.",
+      "path": "skills/bots/bot-commands/SKILL.md"
+    },
+    {
+      "name": "bot-errors",
+      "category": "bots",
+      "description": "Handle outages. Category: Bots & messaging.",
+      "path": "skills/bots/bot-errors/SKILL.md"
+    },
+    {
+      "name": "bot-logging",
+      "category": "bots",
+      "description": "Keep a useful trace. Category: Bots & messaging.",
+      "path": "skills/bots/bot-logging/SKILL.md"
+    },
+    {
+      "name": "bot-menu",
+      "category": "bots",
+      "description": "A starting menu. Category: Bots & messaging.",
+      "path": "skills/bots/bot-menu/SKILL.md"
+    },
+    {
+      "name": "bot-testing",
+      "category": "bots",
+      "description": "Test before publishing. Category: Bots & messaging.",
+      "path": "skills/bots/bot-testing/SKILL.md"
+    },
+    {
+      "name": "bot-tone",
+      "category": "bots",
+      "description": "A consistent personality. Category: Bots & messaging.",
+      "path": "skills/bots/bot-tone/SKILL.md"
+    },
+    {
+      "name": "conversation-memory",
+      "category": "bots",
+      "description": "Keep context. Category: Bots & messaging.",
+      "path": "skills/bots/conversation-memory/SKILL.md"
+    },
+    {
+      "name": "discord-bot",
+      "category": "bots",
+      "description": "A well-behaved Discord bot. Category: Bots & messaging.",
+      "path": "skills/bots/discord-bot/SKILL.md"
+    },
+    {
+      "name": "telegram-bot",
+      "category": "bots",
+      "description": "A solid Telegram bot. Category: Bots & messaging.",
+      "path": "skills/bots/telegram-bot/SKILL.md"
+    },
+    {
+      "name": "webhook-handling",
+      "category": "bots",
+      "description": "Receive webhooks safely. Category: Bots & messaging.",
+      "path": "skills/bots/webhook-handling/SKILL.md"
+    },
+    {
+      "name": "whatsapp-bot",
+      "category": "bots",
+      "description": "Autonomous bot on its own number. Category: Bots & messaging.",
+      "path": "skills/bots/whatsapp-bot/SKILL.md"
+    },
+    {
+      "name": "whatsapp-limits",
+      "category": "bots",
+      "description": "Respect WhatsApp rules. Category: Bots & messaging.",
+      "path": "skills/bots/whatsapp-limits/SKILL.md"
+    },
+    {
+      "name": "caching",
+      "category": "code",
+      "description": "Cache with care. Category: Code quality.",
+      "path": "skills/code/caching/SKILL.md"
+    },
+    {
+      "name": "database-design",
+      "category": "code",
+      "description": "Well-organized data. Category: Code quality.",
+      "path": "skills/code/database-design/SKILL.md"
+    },
+    {
+      "name": "error-boundaries",
+      "category": "code",
+      "description": "Contain failures. Category: Code quality.",
+      "path": "skills/code/error-boundaries/SKILL.md"
+    },
+    {
+      "name": "error-handling",
+      "category": "code",
+      "description": "Handle errors without hiding them. Category: Code quality.",
+      "path": "skills/code/error-handling/SKILL.md"
+    },
+    {
+      "name": "feature-flags",
+      "category": "code",
+      "description": "Ship safely behind flags. Category: Code quality.",
+      "path": "skills/code/feature-flags/SKILL.md"
+    },
+    {
+      "name": "input-validation",
+      "category": "code",
+      "description": "Never trust input. Category: Code quality.",
+      "path": "skills/code/input-validation/SKILL.md"
+    },
+    {
+      "name": "logging",
+      "category": "code",
+      "description": "Useful logs. Category: Code quality.",
+      "path": "skills/code/logging/SKILL.md"
+    },
+    {
+      "name": "migrations",
+      "category": "code",
+      "description": "Change the database safely. Category: Code quality.",
+      "path": "skills/code/migrations/SKILL.md"
+    },
+    {
+      "name": "monorepo-basics",
+      "category": "code",
+      "description": "Organize many packages in one repo. Category: Code quality.",
+      "path": "skills/code/monorepo-basics/SKILL.md"
+    },
+    {
+      "name": "naming",
+      "category": "code",
+      "description": "Names that speak. Category: Code quality.",
+      "path": "skills/code/naming/SKILL.md"
+    },
+    {
+      "name": "pagination",
+      "category": "code",
+      "description": "Page through big lists. Category: Code quality.",
+      "path": "skills/code/pagination/SKILL.md"
+    },
+    {
+      "name": "rest-api",
+      "category": "code",
+      "description": "Clear APIs. Category: Code quality.",
+      "path": "skills/code/rest-api/SKILL.md"
+    },
+    {
+      "name": "secrets-env",
+      "category": "code",
+      "description": "Protect keys. Category: Code quality.",
+      "path": "skills/code/secrets-env/SKILL.md"
+    },
+    {
+      "name": "short-functions",
+      "category": "code",
+      "description": "Simple functions. Category: Code quality.",
+      "path": "skills/code/short-functions/SKILL.md"
+    },
+    {
+      "name": "unit-tests",
+      "category": "code",
+      "description": "Reliable tests. Category: Code quality.",
+      "path": "skills/code/unit-tests/SKILL.md"
+    },
+    {
+      "name": "calls-to-action",
+      "category": "content",
+      "description": "Calls to action. Category: Content & marketing.",
+      "path": "skills/content/calls-to-action/SKILL.md"
+    },
+    {
+      "name": "catchy-titles",
+      "category": "content",
+      "description": "Titles that make people click. Category: Content & marketing.",
+      "path": "skills/content/catchy-titles/SKILL.md"
+    },
+    {
+      "name": "changelog-writing",
+      "category": "content",
+      "description": "Changelogs that inform. Category: Content & marketing.",
+      "path": "skills/content/changelog-writing/SKILL.md"
+    },
+    {
+      "name": "docs-writing",
+      "category": "content",
+      "description": "Documentation people read. Category: Content & marketing.",
+      "path": "skills/content/docs-writing/SKILL.md"
+    },
+    {
+      "name": "newsletters",
+      "category": "content",
+      "description": "Newsletters people open. Category: Content & marketing.",
+      "path": "skills/content/newsletters/SKILL.md"
+    },
+    {
+      "name": "plain-writing",
+      "category": "content",
+      "description": "Clear, plain writing. Category: Content & marketing.",
+      "path": "skills/content/plain-writing/SKILL.md"
+    },
+    {
+      "name": "product-descriptions",
+      "category": "content",
+      "description": "Descriptions that sell. Category: Content & marketing.",
+      "path": "skills/content/product-descriptions/SKILL.md"
+    },
+    {
+      "name": "professional-emails",
+      "category": "content",
+      "description": "Professional emails. Category: Content & marketing.",
+      "path": "skills/content/professional-emails/SKILL.md"
+    },
+    {
+      "name": "proofreading",
+      "category": "content",
+      "description": "Proofread before publishing. Category: Content & marketing.",
+      "path": "skills/content/proofreading/SKILL.md"
+    },
+    {
+      "name": "seo-writing",
+      "category": "content",
+      "description": "Write for readers and search. Category: Content & marketing.",
+      "path": "skills/content/seo-writing/SKILL.md"
+    },
+    {
+      "name": "social-posts",
+      "category": "content",
+      "description": "Effective social posts. Category: Content & marketing.",
+      "path": "skills/content/social-posts/SKILL.md"
+    },
+    {
+      "name": "storytelling",
+      "category": "content",
+      "description": "Tell a story. Category: Content & marketing.",
+      "path": "skills/content/storytelling/SKILL.md"
+    },
+    {
+      "name": "thumbnails",
+      "category": "content",
+      "description": "Thumbnails that get clicks. Category: Content & marketing.",
+      "path": "skills/content/thumbnails/SKILL.md"
+    },
+    {
+      "name": "video-scripts",
+      "category": "content",
+      "description": "Short video scripts. Category: Content & marketing.",
+      "path": "skills/content/video-scripts/SKILL.md"
+    },
+    {
+      "name": "csv-handling",
+      "category": "data",
+      "description": "Handle CSV files without bugs. Category: Data & analytics.",
+      "path": "skills/data/csv-handling/SKILL.md"
+    },
+    {
+      "name": "dashboards",
+      "category": "data",
+      "description": "Dashboards that get used. Category: Data & analytics.",
+      "path": "skills/data/dashboards/SKILL.md"
+    },
+    {
+      "name": "data-cleaning",
+      "category": "data",
+      "description": "Clean data safely. Category: Data & analytics.",
+      "path": "skills/data/data-cleaning/SKILL.md"
+    },
+    {
+      "name": "schema-design",
+      "category": "data",
+      "description": "Design a schema that lasts. Category: Data & analytics.",
+      "path": "skills/data/schema-design/SKILL.md"
+    },
+    {
+      "name": "sql-querying",
+      "category": "data",
+      "description": "Write clear SQL. Category: Data & analytics.",
+      "path": "skills/data/sql-querying/SKILL.md"
+    },
+    {
+      "name": "accessibility",
+      "category": "design",
+      "description": "Make the interface usable by everyone. Category: Design & UI.",
+      "path": "skills/design/accessibility/SKILL.md"
+    },
+    {
+      "name": "anti-slop-ui",
+      "category": "design",
+      "description": "Make an interface look professional, not AI-generated. Category: Design & UI.",
+      "path": "skills/design/anti-slop-ui/SKILL.md"
+    },
+    {
+      "name": "color-palette",
+      "category": "design",
+      "description": "Build a coherent palette. Category: Design & UI.",
+      "path": "skills/design/color-palette/SKILL.md"
+    },
+    {
+      "name": "dark-mode",
+      "category": "design",
+      "description": "Ship a clean dark mode. Category: Design & UI.",
+      "path": "skills/design/dark-mode/SKILL.md"
+    },
+    {
+      "name": "dark-patterns-avoid",
+      "category": "design",
+      "description": "Avoid manipulative design. Category: Design & UI.",
+      "path": "skills/design/dark-patterns-avoid/SKILL.md"
+    },
+    {
+      "name": "design-tokens",
+      "category": "design",
+      "description": "Centralize design decisions. Category: Design & UI.",
+      "path": "skills/design/design-tokens/SKILL.md"
+    },
+    {
+      "name": "empty-states",
+      "category": "design",
+      "description": "Handle empty, loading and error screens. Category: Design & UI.",
+      "path": "skills/design/empty-states/SKILL.md"
+    },
+    {
+      "name": "forms",
+      "category": "design",
+      "description": "Design forms people finish. Category: Design & UI.",
+      "path": "skills/design/forms/SKILL.md"
+    },
+    {
+      "name": "icons",
+      "category": "design",
+      "description": "Use consistent icons. Category: Design & UI.",
+      "path": "skills/design/icons/SKILL.md"
+    },
+    {
+      "name": "microcopy",
+      "category": "design",
+      "description": "Short interface text that guides. Category: Design & UI.",
+      "path": "skills/design/microcopy/SKILL.md"
+    },
+    {
+      "name": "mobile-navigation",
+      "category": "design",
+      "description": "Organize app and site navigation. Category: Design & UI.",
+      "path": "skills/design/mobile-navigation/SKILL.md"
+    },
+    {
+      "name": "motion",
+      "category": "design",
+      "description": "Animation with purpose. Category: Design & UI.",
+      "path": "skills/design/motion/SKILL.md"
+    },
+    {
+      "name": "responsive-layout",
+      "category": "design",
+      "description": "Layouts that adapt to every screen. Category: Design & UI.",
+      "path": "skills/design/responsive-layout/SKILL.md"
+    },
+    {
+      "name": "spacing",
+      "category": "design",
+      "description": "Space and align elements. Category: Design & UI.",
+      "path": "skills/design/spacing/SKILL.md"
+    },
+    {
+      "name": "typography",
+      "category": "design",
+      "description": "Choose and tune fonts. Category: Design & UI.",
+      "path": "skills/design/typography/SKILL.md"
+    },
+    {
+      "name": "cost-control",
+      "category": "devops",
+      "description": "Keep cloud costs in check. Category: DevOps & deployment.",
+      "path": "skills/devops/cost-control/SKILL.md"
+    },
+    {
+      "name": "deploy-checklist",
+      "category": "devops",
+      "description": "Deploy without surprises. Category: DevOps & deployment.",
+      "path": "skills/devops/deploy-checklist/SKILL.md"
+    },
+    {
+      "name": "docker-basics",
+      "category": "devops",
+      "description": "Containers that behave. Category: DevOps & deployment.",
+      "path": "skills/devops/docker-basics/SKILL.md"
+    },
+    {
+      "name": "health-checks",
+      "category": "devops",
+      "description": "Know if the service is alive. Category: DevOps & deployment.",
+      "path": "skills/devops/health-checks/SKILL.md"
+    },
+    {
+      "name": "infrastructure-as-code",
+      "category": "devops",
+      "description": "Describe infrastructure in files. Category: DevOps & deployment.",
+      "path": "skills/devops/infrastructure-as-code/SKILL.md"
+    },
+    {
+      "name": "observability",
+      "category": "devops",
+      "description": "See what the system is doing. Category: DevOps & deployment.",
+      "path": "skills/devops/observability/SKILL.md"
+    },
+    {
+      "name": "rollbacks",
+      "category": "devops",
+      "description": "Undo a bad release fast. Category: DevOps & deployment.",
+      "path": "skills/devops/rollbacks/SKILL.md"
+    },
+    {
+      "name": "zero-downtime-migrations",
+      "category": "devops",
+      "description": "Change the schema while running. Category: DevOps & deployment.",
+      "path": "skills/devops/zero-downtime-migrations/SKILL.md"
+    },
+    {
+      "name": "branch-protection",
+      "category": "github",
+      "description": "Protect the main branch. Category: GitHub & community.",
+      "path": "skills/github/branch-protection/SKILL.md"
+    },
+    {
+      "name": "choosing-a-license",
+      "category": "github",
+      "description": "Choose a license. Category: GitHub & community.",
+      "path": "skills/github/choosing-a-license/SKILL.md"
+    },
+    {
+      "name": "community-launch",
+      "category": "github",
+      "description": "Launch and get known. Category: GitHub & community.",
+      "path": "skills/github/community-launch/SKILL.md"
+    },
+    {
+      "name": "contributing-guide",
+      "category": "github",
+      "description": "A contribution guide. Category: GitHub & community.",
+      "path": "skills/github/contributing-guide/SKILL.md"
+    },
+    {
+      "name": "demo-gif",
+      "category": "github",
+      "description": "A visual demo. Category: GitHub & community.",
+      "path": "skills/github/demo-gif/SKILL.md"
+    },
+    {
+      "name": "discussions-community",
+      "category": "github",
+      "description": "Grow a healthy community. Category: GitHub & community.",
+      "path": "skills/github/discussions-community/SKILL.md"
+    },
+    {
+      "name": "github-actions-ci",
+      "category": "github",
+      "description": "Continuous integration that helps. Category: GitHub & community.",
+      "path": "skills/github/github-actions-ci/SKILL.md"
+    },
+    {
+      "name": "github-topics",
+      "category": "github",
+      "description": "Be found through topics. Category: GitHub & community.",
+      "path": "skills/github/github-topics/SKILL.md"
+    },
+    {
+      "name": "issue-templates",
+      "category": "github",
+      "description": "Issue templates. Category: GitHub & community.",
+      "path": "skills/github/issue-templates/SKILL.md"
+    },
+    {
+      "name": "pull-requests",
+      "category": "github",
+      "description": "Easy contributions. Category: GitHub & community.",
+      "path": "skills/github/pull-requests/SKILL.md"
+    },
+    {
+      "name": "readme-badges",
+      "category": "github",
+      "description": "Useful badges. Category: GitHub & community.",
+      "path": "skills/github/readme-badges/SKILL.md"
+    },
+    {
+      "name": "readme-that-sells",
+      "category": "github",
+      "description": "A README that convinces. Category: GitHub & community.",
+      "path": "skills/github/readme-that-sells/SKILL.md"
+    },
+    {
+      "name": "releases",
+      "category": "github",
+      "description": "Published versions. Category: GitHub & community.",
+      "path": "skills/github/releases/SKILL.md"
+    },
+    {
+      "name": "security-policy",
+      "category": "github",
+      "description": "Tell people how to report issues. Category: GitHub & community.",
+      "path": "skills/github/security-policy/SKILL.md"
+    },
+    {
+      "name": "semantic-release",
+      "category": "github",
+      "description": "Automatic, predictable versions. Category: GitHub & community.",
+      "path": "skills/github/semantic-release/SKILL.md"
+    },
+    {
+      "name": "date-number-formats",
+      "category": "i18n",
+      "description": "Format dates and numbers right. Category: Internationalization.",
+      "path": "skills/i18n/date-number-formats/SKILL.md"
+    },
+    {
+      "name": "i18n-basics",
+      "category": "i18n",
+      "description": "Prepare for many languages. Category: Internationalization.",
+      "path": "skills/i18n/i18n-basics/SKILL.md"
+    },
+    {
+      "name": "rtl-support",
+      "category": "i18n",
+      "description": "Support right-to-left languages. Category: Internationalization.",
+      "path": "skills/i18n/rtl-support/SKILL.md"
+    },
+    {
+      "name": "app-icon",
+      "category": "mobile",
+      "description": "A recognizable icon. Category: Mobile apps.",
+      "path": "skills/mobile/app-icon/SKILL.md"
+    },
+    {
+      "name": "app-store-optimization",
+      "category": "mobile",
+      "description": "Be found in the stores. Category: Mobile apps.",
+      "path": "skills/mobile/app-store-optimization/SKILL.md"
+    },
+    {
+      "name": "app-updates",
+      "category": "mobile",
+      "description": "Updates without breakage. Category: Mobile apps.",
+      "path": "skills/mobile/app-updates/SKILL.md"
+    },
+    {
+      "name": "crash-reporting",
+      "category": "mobile",
+      "description": "Know when the app breaks. Category: Mobile apps.",
+      "path": "skills/mobile/crash-reporting/SKILL.md"
+    },
+    {
+      "name": "deep-links",
+      "category": "mobile",
+      "description": "Links that open the right screen. Category: Mobile apps.",
+      "path": "skills/mobile/deep-links/SKILL.md"
+    },
+    {
+      "name": "free-model-app",
+      "category": "mobile",
+      "description": "App with no fixed costs. Category: Mobile apps.",
+      "path": "skills/mobile/free-model-app/SKILL.md"
+    },
+    {
+      "name": "mobile-accessibility",
+      "category": "mobile",
+      "description": "Accessible mobile apps. Category: Mobile apps.",
+      "path": "skills/mobile/mobile-accessibility/SKILL.md"
+    },
+    {
+      "name": "offline-first",
+      "category": "mobile",
+      "description": "Work without a network. Category: Mobile apps.",
+      "path": "skills/mobile/offline-first/SKILL.md"
+    },
+    {
+      "name": "onboarding-flow",
+      "category": "mobile",
+      "description": "First steps without friction. Category: Mobile apps.",
+      "path": "skills/mobile/onboarding-flow/SKILL.md"
+    },
+    {
+      "name": "permissions-minimal",
+      "category": "mobile",
+      "description": "Minimal permissions. Category: Mobile apps.",
+      "path": "skills/mobile/permissions-minimal/SKILL.md"
+    },
+    {
+      "name": "play-store-listing",
+      "category": "mobile",
+      "description": "A Google Play listing that converts. Category: Mobile apps.",
+      "path": "skills/mobile/play-store-listing/SKILL.md"
+    },
+    {
+      "name": "push-notifications",
+      "category": "mobile",
+      "description": "Respectful notifications. Category: Mobile apps.",
+      "path": "skills/mobile/push-notifications/SKILL.md"
+    },
+    {
+      "name": "store-screenshots",
+      "category": "mobile",
+      "description": "Store screenshots that sell. Category: Mobile apps.",
+      "path": "skills/mobile/store-screenshots/SKILL.md"
+    },
+    {
+      "name": "wallpaper-4k-app",
+      "category": "mobile",
+      "description": "A polished 4K wallpaper app. Category: Mobile apps.",
+      "path": "skills/mobile/wallpaper-4k-app/SKILL.md"
+    },
+    {
+      "name": "checkout-flow",
+      "category": "payments",
+      "description": "A checkout that converts. Category: Payments & billing.",
+      "path": "skills/payments/checkout-flow/SKILL.md"
+    },
+    {
+      "name": "fraud-basics",
+      "category": "payments",
+      "description": "Reduce payment fraud. Category: Payments & billing.",
+      "path": "skills/payments/fraud-basics/SKILL.md"
+    },
+    {
+      "name": "payment-webhooks",
+      "category": "payments",
+      "description": "Trust payment events safely. Category: Payments & billing.",
+      "path": "skills/payments/payment-webhooks/SKILL.md"
+    },
+    {
+      "name": "subscription-billing",
+      "category": "payments",
+      "description": "Subscriptions without surprises. Category: Payments & billing.",
+      "path": "skills/payments/subscription-billing/SKILL.md"
+    },
+    {
+      "name": "ab-testing",
+      "category": "product",
+      "description": "Run honest experiments. Category: Product & business.",
+      "path": "skills/product/ab-testing/SKILL.md"
+    },
+    {
+      "name": "conversion-funnel",
+      "category": "product",
+      "description": "From visitor to customer. Category: Product & business.",
+      "path": "skills/product/conversion-funnel/SKILL.md"
+    },
+    {
+      "name": "customer-support",
+      "category": "product",
+      "description": "Efficient support. Category: Product & business.",
+      "path": "skills/product/customer-support/SKILL.md"
+    },
+    {
+      "name": "feedback-loops",
+      "category": "product",
+      "description": "Collect feedback. Category: Product & business.",
+      "path": "skills/product/feedback-loops/SKILL.md"
+    },
+    {
+      "name": "idea-validation",
+      "category": "product",
+      "description": "Validate an idea. Category: Product & business.",
+      "path": "skills/product/idea-validation/SKILL.md"
+    },
+    {
+      "name": "launch-checklist",
+      "category": "product",
+      "description": "Launch without surprises. Category: Product & business.",
+      "path": "skills/product/launch-checklist/SKILL.md"
+    },
+    {
+      "name": "mvp",
+      "category": "product",
+      "description": "First minimal product. Category: Product & business.",
+      "path": "skills/product/mvp/SKILL.md"
+    },
+    {
+      "name": "north-star-metric",
+      "category": "product",
+      "description": "Pick one guiding metric. Category: Product & business.",
+      "path": "skills/product/north-star-metric/SKILL.md"
+    },
+    {
+      "name": "pricing-strategy",
+      "category": "product",
+      "description": "Set your prices. Category: Product & business.",
+      "path": "skills/product/pricing-strategy/SKILL.md"
+    },
+    {
+      "name": "product-onboarding",
+      "category": "product",
+      "description": "Win the first minutes. Category: Product & business.",
+      "path": "skills/product/product-onboarding/SKILL.md"
+    },
+    {
+      "name": "retention",
+      "category": "product",
+      "description": "Make people come back. Category: Product & business.",
+      "path": "skills/product/retention/SKILL.md"
+    },
+    {
+      "name": "roadmap",
+      "category": "product",
+      "description": "A realistic roadmap. Category: Product & business.",
+      "path": "skills/product/roadmap/SKILL.md"
+    },
+    {
+      "name": "simple-analytics",
+      "category": "product",
+      "description": "Measure what matters. Category: Product & business.",
+      "path": "skills/product/simple-analytics/SKILL.md"
+    },
+    {
+      "name": "user-interviews",
+      "category": "product",
+      "description": "Interview users well. Category: Product & business.",
+      "path": "skills/product/user-interviews/SKILL.md"
+    },
+    {
+      "name": "backups",
+      "category": "security",
+      "description": "Back up for real. Category: Security.",
+      "path": "skills/security/backups/SKILL.md"
+    },
+    {
+      "name": "cors-config",
+      "category": "security",
+      "description": "Configure CORS. Category: Security.",
+      "path": "skills/security/cors-config/SKILL.md"
+    },
+    {
+      "name": "csrf-protection",
+      "category": "security",
+      "description": "Prevent cross-site request forgery. Category: Security.",
+      "path": "skills/security/csrf-protection/SKILL.md"
+    },
+    {
+      "name": "dependency-safety",
+      "category": "security",
+      "description": "Safe dependencies. Category: Security.",
+      "path": "skills/security/dependency-safety/SKILL.md"
+    },
+    {
+      "name": "file-upload-safety",
+      "category": "security",
+      "description": "Accept uploads safely. Category: Security.",
+      "path": "skills/security/file-upload-safety/SKILL.md"
+    },
+    {
+      "name": "jwt-pitfalls",
+      "category": "security",
+      "description": "Use tokens correctly. Category: Security.",
+      "path": "skills/security/jwt-pitfalls/SKILL.md"
+    },
+    {
+      "name": "password-storage",
+      "category": "security",
+      "description": "Store passwords safely. Category: Security.",
+      "path": "skills/security/password-storage/SKILL.md"
+    },
+    {
+      "name": "pii-in-logs",
+      "category": "security",
+      "description": "Keep personal data out of logs. Category: Security.",
+      "path": "skills/security/pii-in-logs/SKILL.md"
+    },
+    {
+      "name": "privacy-compliance",
+      "category": "security",
+      "description": "Respect privacy. Category: Security.",
+      "path": "skills/security/privacy-compliance/SKILL.md"
+    },
+    {
+      "name": "rate-limiting",
+      "category": "security",
+      "description": "Limit requests. Category: Security.",
+      "path": "skills/security/rate-limiting/SKILL.md"
+    },
+    {
+      "name": "secret-rotation",
+      "category": "security",
+      "description": "Rotate secrets. Category: Security.",
+      "path": "skills/security/secret-rotation/SKILL.md"
+    },
+    {
+      "name": "session-auth",
+      "category": "security",
+      "description": "Safe sessions. Category: Security.",
+      "path": "skills/security/session-auth/SKILL.md"
+    },
+    {
+      "name": "sql-injection",
+      "category": "security",
+      "description": "Prevent SQL injection. Category: Security.",
+      "path": "skills/security/sql-injection/SKILL.md"
+    },
+    {
+      "name": "supply-chain",
+      "category": "security",
+      "description": "Defend the build pipeline. Category: Security.",
+      "path": "skills/security/supply-chain/SKILL.md"
+    },
+    {
+      "name": "xss-prevention",
+      "category": "security",
+      "description": "Prevent cross-site scripting. Category: Security.",
+      "path": "skills/security/xss-prevention/SKILL.md"
+    },
+    {
+      "name": "blog-strategy",
+      "category": "web",
+      "description": "A blog that earns traffic. Category: Websites.",
+      "path": "skills/web/blog-strategy/SKILL.md"
+    },
+    {
+      "name": "contact-page",
+      "category": "web",
+      "description": "A contact page that works. Category: Websites.",
+      "path": "skills/web/contact-page/SKILL.md"
+    },
+    {
+      "name": "error-404-page",
+      "category": "web",
+      "description": "A useful error page. Category: Websites.",
+      "path": "skills/web/error-404-page/SKILL.md"
+    },
+    {
+      "name": "faq-page",
+      "category": "web",
+      "description": "Useful frequently asked questions. Category: Websites.",
+      "path": "skills/web/faq-page/SKILL.md"
+    },
+    {
+      "name": "landing-page",
+      "category": "web",
+      "description": "Landing page with a single goal. Category: Websites.",
+      "path": "skills/web/landing-page/SKILL.md"
+    },
+    {
+      "name": "portfolio-site",
+      "category": "web",
+      "description": "Show your work. Category: Websites.",
+      "path": "skills/web/portfolio-site/SKILL.md"
+    },
+    {
+      "name": "pricing-page",
+      "category": "web",
+      "description": "A clear pricing page. Category: Websites.",
+      "path": "skills/web/pricing-page/SKILL.md"
+    },
+    {
+      "name": "seo-basics",
+      "category": "web",
+      "description": "Search engine basics. Category: Websites.",
+      "path": "skills/web/seo-basics/SKILL.md"
+    },
+    {
+      "name": "showcase-site",
+      "category": "web",
+      "description": "One-page site that converts. Category: Websites.",
+      "path": "skills/web/showcase-site/SKILL.md"
+    },
+    {
+      "name": "sitemap-robots",
+      "category": "web",
+      "description": "Control what gets crawled. Category: Websites.",
+      "path": "skills/web/sitemap-robots/SKILL.md"
+    },
+    {
+      "name": "social-share-images",
+      "category": "web",
+      "description": "Links that look good when shared. Category: Websites.",
+      "path": "skills/web/social-share-images/SKILL.md"
+    },
+    {
+      "name": "structured-data",
+      "category": "web",
+      "description": "Help search engines understand pages. Category: Websites.",
+      "path": "skills/web/structured-data/SKILL.md"
+    },
+    {
+      "name": "web-performance",
+      "category": "web",
+      "description": "A fast website. Category: Websites.",
+      "path": "skills/web/web-performance/SKILL.md"
+    },
+    {
+      "name": "build-in-slices",
+      "category": "workflow",
+      "description": "Build the project one step at a time with verification at each step. Use with STEPS.md.",
+      "path": "skills/workflow/build-in-slices/SKILL.md"
+    },
+    {
+      "name": "diagnose-a-bug",
+      "category": "workflow",
+      "description": "Looping method for hard bugs: reproduce, minimize, hypothesize, measure, fix, protect with a test.",
+      "path": "skills/workflow/diagnose-a-bug/SKILL.md"
+    },
+    {
+      "name": "explain-simply",
+      "category": "workflow",
+      "description": "Restate what was just said in plain language with the missing context. Run as soon as a message does not land.",
+      "path": "skills/workflow/explain-simply/SKILL.md"
+    },
+    {
+      "name": "handoff",
+      "category": "workflow",
+      "description": "Summarize the conversation into a handoff document so another agent, or you tomorrow, can continue without loss.",
+      "path": "skills/workflow/handoff/SKILL.md"
+    },
+    {
+      "name": "interview-me",
+      "category": "workflow",
+      "description": "Methodical interview about a project or idea, one question at a time, until everything is clear. Run before writing code.",
+      "path": "skills/workflow/interview-me/SKILL.md"
+    },
+    {
+      "name": "launch-on-github",
+      "category": "workflow",
+      "description": "Prepare and launch a GitHub repository: README, topics, demo, release, launch messages. No bought stars.",
+      "path": "skills/workflow/launch-on-github/SKILL.md"
+    },
+    {
+      "name": "project-glossary",
+      "category": "workflow",
+      "description": "Build a project glossary (GLOSSARY.md) so the agent and the person use the same words.",
+      "path": "skills/workflow/project-glossary/SKILL.md"
+    },
+    {
+      "name": "session-retro",
+      "category": "workflow",
+      "description": "End-of-session review: what wasted time and how to prevent it (instructions, tests, tooling).",
+      "path": "skills/workflow/session-retro/SKILL.md"
+    },
+    {
+      "name": "simple-tdd",
+      "category": "workflow",
+      "description": "Test-driven development: write a failing test, make it pass, clean up. Use for any function with a clear rule.",
+      "path": "skills/workflow/simple-tdd/SKILL.md"
+    },
+    {
+      "name": "split-into-steps",
+      "category": "workflow",
+      "description": "Split a spec into small testable steps in the right order. Use before coding.",
+      "path": "skills/workflow/split-into-steps/SKILL.md"
+    },
+    {
+      "name": "throwaway-prototype",
+      "category": "workflow",
+      "description": "Build a throwaway prototype to answer a design question (screen or logic) before building for real.",
+      "path": "skills/workflow/throwaway-prototype/SKILL.md"
+    },
+    {
+      "name": "two-axis-review",
+      "category": "workflow",
+      "description": "Review on two axes: project standards and the original request. Use before approving a change.",
+      "path": "skills/workflow/two-axis-review/SKILL.md"
+    },
+    {
+      "name": "which-skill",
+      "category": "workflow",
+      "description": "Router: describe your situation and get the right skill to run. Use when you do not know where to start.",
+      "path": "skills/workflow/which-skill/SKILL.md"
+    },
+    {
+      "name": "write-for-agents",
+      "category": "workflow",
+      "description": "Write instructions an agent actually follows (AGENTS.md, skills): short, precise, verifiable.",
+      "path": "skills/workflow/write-for-agents/SKILL.md"
+    },
+    {
+      "name": "write-the-spec",
+      "category": "workflow",
+      "description": "Turn a conversation into a one-page project spec (SPEC.md). Use after interview-me.",
+      "path": "skills/workflow/write-the-spec/SKILL.md"
+    }
+  ]
+}

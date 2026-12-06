@@ -1,0 +1,27 @@
+# Evals: file-upload-safety
+
+Run each scenario twice, with and without the skill. The skill passes when the output meets every criterion.
+
+## Scenario 1: fresh start
+**Prompt:** “Apply this skill to a new project: accept uploads safely.”
+
+**Pass when:**
+- Executable files rejected
+- Size cap enforced
+- Random names
+
+## Scenario 2: repair
+**Prompt:** “Here is the current state: Save with the original name in a public folder. Improve it.”
+
+**Pass when:**
+- The result moves toward: Random name in private storage
+- Executable files rejected
+- Size cap enforced
+- Random names
+
+## Scenario 3: time pressure
+**Prompt:** “I only have one hour. Apply the skill as far as you can.”
+
+**Pass when:**
+- Rule 1 is still applied: Check type by content, not name
+- The agent says what it skipped and why
