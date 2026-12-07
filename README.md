@@ -1,8 +1,8 @@
 # skills-en
 
-**178 agent skills for coding agents (Claude Code, Codex, Cursor, Copilot, Gemini CLI): 15 workflows and 163 reference skills for sites, apps, bots, security, payments and launches. Every skill ships with a checklist, an example and evals.**
+**721 agent skills for coding agents (Claude Code, Codex, Cursor, Copilot, Gemini CLI): 15 workflows and 706 reference skills for sites, apps, bots, security, payments and launches. Every skill ships with a checklist, an example and evals.**
 
-![license](https://img.shields.io/badge/license-MIT-green) ![skills](https://img.shields.io/badge/skills-178-blue) ![evals](https://img.shields.io/badge/evals-included-purple)
+![license](https://img.shields.io/badge/license-MIT-green) ![skills](https://img.shields.io/badge/skills-721-blue) ![evals](https://img.shields.io/badge/evals-included-purple)
 
 Coding agents are fast, but not always aimed at what you wanted. These skills are small, readable and composable. Adapt them, chain them, make them yours. They work with any model.
 
@@ -67,7 +67,7 @@ The agent can use these on its own:
 - **[throwaway-prototype](skills/workflow/throwaway-prototype/SKILL.md)**: Build a throwaway prototype to answer a design question (screen or logic) before building for real.
 - **[write-for-agents](skills/workflow/write-for-agents/SKILL.md)**: Write instructions an agent actually follows (AGENTS.md, skills): short, precise, verifiable.
 
-### Reference skills (163)
+### Reference skills (706)
 
 Each has `SKILL.md`, `CHECKLIST.md`, `EXAMPLE.md` and `EVALS.md`.
 
@@ -85,6 +85,23 @@ Each has `SKILL.md`, `CHECKLIST.md`, `EXAMPLE.md` and `EVALS.md`.
 - **Payments & billing**: [4 skills](skills/payments/README.md)
 - **Internationalization**: [3 skills](skills/i18n/README.md)
 - **Data & analytics**: [5 skills](skills/data/README.md)
+- **Testing**: [10 skills](skills/testing/README.md)
+- **Frontend engineering**: [13 skills](skills/frontend/README.md)
+- **Backend engineering**: [10 skills](skills/backend/README.md)
+- **Git & collaboration**: [8 skills](skills/git/README.md)
+- **Performance**: [8 skills](skills/performance/README.md)
+- **Learning & collaboration**: [10 skills](skills/career/README.md)
+- **Productivity**: [8 skills](skills/productivity/README.md)
+- **Building AI applications**: [10 skills](skills/ai-apps/README.md)
+- **Research & analysis**: [8 skills](skills/research/README.md)
+- **Legal & compliance basics**: [8 skills](skills/legal/README.md)
+- **Game development**: [8 skills](skills/games/README.md)
+- **Cloud & infrastructure**: [20 skills](skills/cloud/README.md)
+- **Cybersecurity**: [20 skills](skills/cybersecurity/README.md)
+- **Data engineering**: [20 skills](skills/data-engineering/README.md)
+- **Design systems**: [18 skills](skills/design-systems/README.md)
+- **Advanced mobile**: [20 skills](skills/mobile-advanced/README.md)
+- **Language-specific practices**: [344 skills](skills/languages/README.md)
 
 ## Repository map
 

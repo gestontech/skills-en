@@ -14,4 +14,21 @@
 - [Payments & billing](../skills/payments/README.md): 4 skills
 - [Internationalization](../skills/i18n/README.md): 3 skills
 - [Data & analytics](../skills/data/README.md): 5 skills
+- [Testing](../skills/testing/README.md): 10 skills
+- [Frontend engineering](../skills/frontend/README.md): 13 skills
+- [Backend engineering](../skills/backend/README.md): 10 skills
+- [Git & collaboration](../skills/git/README.md): 8 skills
+- [Performance](../skills/performance/README.md): 8 skills
+- [Learning & collaboration](../skills/career/README.md): 10 skills
+- [Productivity](../skills/productivity/README.md): 8 skills
+- [Building AI applications](../skills/ai-apps/README.md): 10 skills
+- [Research & analysis](../skills/research/README.md): 8 skills
+- [Legal & compliance basics](../skills/legal/README.md): 8 skills
+- [Game development](../skills/games/README.md): 8 skills
+- [Cloud & infrastructure](../skills/cloud/README.md): 20 skills
+- [Cybersecurity](../skills/cybersecurity/README.md): 20 skills
+- [Data engineering](../skills/data-engineering/README.md): 20 skills
+- [Design systems](../skills/design-systems/README.md): 18 skills
+- [Advanced mobile](../skills/mobile-advanced/README.md): 20 skills
+- [Language-specific practices](../skills/languages/README.md): 344 skills
 - [Workflow](../skills/workflow/README.md): 15 skills
