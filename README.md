@@ -114,10 +114,6 @@ Each has `SKILL.md`, `CHECKLIST.md`, `EXAMPLE.md` and `EVALS.md`.
 | `scripts/` | Validate, scaffold, install, build catalog |
 | `skills.json` | Machine-readable catalog |
 
-## Credits
-
-Workflow ideas such as interviewing first, test-driven loops and handoffs build on well-known practices, including the MIT-licensed [mattpocock/skills](https://github.com/mattpocock/skills). All text here is original and adds the domains, evals, templates and tooling listed above.
-
 ## Contributing and license
 
 See [CONTRIBUTING.md](CONTRIBUTING.md) and [SECURITY.md](SECURITY.md). MIT licensed, see [LICENSE](LICENSE).
