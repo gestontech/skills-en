@@ -1,6 +1,6 @@
 ---
 name: accessible-documents
-description: Accessible PDFs and documents. Category: Accessibility.
+description: "Accessible PDFs and documents. Category: Accessibility."
 ---
 
 # accessible-documents

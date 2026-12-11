@@ -1,6 +1,6 @@
 ---
 name: streaming-setup
-description: Reliable live streams. Category: Video, audio & creative.
+description: "Reliable live streams. Category: Video, audio & creative."
 ---
 
 # streaming-setup

@@ -1,6 +1,6 @@
 ---
 name: event-driven-basics
-description: Use events deliberately. Category: Software architecture.
+description: "Use events deliberately. Category: Software architecture."
 ---
 
 # event-driven-basics

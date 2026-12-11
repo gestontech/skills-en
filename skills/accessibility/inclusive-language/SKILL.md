@@ -1,6 +1,6 @@
 ---
 name: inclusive-language
-description: Write for everyone. Category: Accessibility.
+description: "Write for everyone. Category: Accessibility."
 ---
 
 # inclusive-language

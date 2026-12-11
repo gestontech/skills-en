@@ -1,6 +1,6 @@
 ---
 name: keyword-research
-description: Find what people actually search. Category: Search optimization.
+description: "Find what people actually search. Category: Search optimization."
 ---
 
 # keyword-research

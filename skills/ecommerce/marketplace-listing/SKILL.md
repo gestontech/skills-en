@@ -1,6 +1,6 @@
 ---
 name: marketplace-listing
-description: Sell on marketplaces. Category: E-commerce.
+description: "Sell on marketplaces. Category: E-commerce."
 ---
 
 # marketplace-listing

@@ -1,6 +1,6 @@
 ---
 name: social-video-formats
-description: Right format per platform. Category: Video, audio & creative.
+description: "Right format per platform. Category: Video, audio & creative."
 ---
 
 # social-video-formats

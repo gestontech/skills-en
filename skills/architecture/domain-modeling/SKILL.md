@@ -1,6 +1,6 @@
 ---
 name: domain-modeling
-description: Model the business, not the tables. Category: Software architecture.
+description: "Model the business, not the tables. Category: Software architecture."
 ---
 
 # domain-modeling

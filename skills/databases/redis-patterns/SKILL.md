@@ -1,6 +1,6 @@
 ---
 name: redis-patterns
-description: Use in-memory stores well. Category: Databases.
+description: "Use in-memory stores well. Category: Databases."
 ---
 
 # redis-patterns

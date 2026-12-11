@@ -1,6 +1,6 @@
 ---
 name: prompt-injection-defense
-description: Defend language model apps. Category: Machine learning engineering.
+description: "Defend language model apps. Category: Machine learning engineering."
 ---
 
 # prompt-injection-defense

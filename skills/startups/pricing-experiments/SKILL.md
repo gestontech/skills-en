@@ -1,6 +1,6 @@
 ---
 name: pricing-experiments
-description: Test prices safely. Category: Startups & business.
+description: "Test prices safely. Category: Startups & business."
 ---
 
 # pricing-experiments

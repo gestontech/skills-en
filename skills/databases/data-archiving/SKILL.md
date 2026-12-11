@@ -1,6 +1,6 @@
 ---
 name: data-archiving
-description: Archive old data. Category: Databases.
+description: "Archive old data. Category: Databases."
 ---
 
 # data-archiving

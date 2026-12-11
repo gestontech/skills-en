@@ -1,6 +1,6 @@
 ---
 name: firmware-updates
-description: Update devices safely. Category: Hardware & IoT.
+description: "Update devices safely. Category: Hardware & IoT."
 ---
 
 # firmware-updates

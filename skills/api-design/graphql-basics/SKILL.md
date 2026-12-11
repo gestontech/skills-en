@@ -1,6 +1,6 @@
 ---
 name: graphql-basics
-description: Use GraphQL well. Category: API design.
+description: "Use GraphQL well. Category: API design."
 ---
 
 # graphql-basics

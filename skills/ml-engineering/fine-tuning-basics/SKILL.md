@@ -1,6 +1,6 @@
 ---
 name: fine-tuning-basics
-description: Fine-tune sensibly. Category: Machine learning engineering.
+description: "Fine-tune sensibly. Category: Machine learning engineering."
 ---
 
 # fine-tuning-basics

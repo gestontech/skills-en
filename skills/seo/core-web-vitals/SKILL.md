@@ -1,6 +1,6 @@
 ---
 name: core-web-vitals
-description: Meet the page experience metrics. Category: Search optimization.
+description: "Meet the page experience metrics. Category: Search optimization."
 ---
 
 # core-web-vitals

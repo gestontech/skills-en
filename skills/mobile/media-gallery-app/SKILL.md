@@ -1,6 +1,6 @@
 ---
 name: media-gallery-app
-description: Build a fast image-heavy app. Category: Mobile apps.
+description: "Build a fast image-heavy app. Category: Mobile apps."
 ---
 
 # media-gallery-app

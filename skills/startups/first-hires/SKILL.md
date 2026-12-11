@@ -1,6 +1,6 @@
 ---
 name: first-hires
-description: Hire the first people well. Category: Startups & business.
+description: "Hire the first people well. Category: Startups & business."
 ---
 
 # first-hires

@@ -1,6 +1,6 @@
 ---
 name: embeddings-basics
-description: Use embeddings well. Category: Machine learning engineering.
+description: "Use embeddings well. Category: Machine learning engineering."
 ---
 
 # embeddings-basics

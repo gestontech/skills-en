@@ -1,6 +1,6 @@
 ---
 name: ml-pipelines
-description: Automate training and deployment. Category: Machine learning engineering.
+description: "Automate training and deployment. Category: Machine learning engineering."
 ---
 
 # ml-pipelines

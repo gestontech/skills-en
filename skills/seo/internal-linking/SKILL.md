@@ -1,6 +1,6 @@
 ---
 name: internal-linking
-description: Connect your pages. Category: Search optimization.
+description: "Connect your pages. Category: Search optimization."
 ---
 
 # internal-linking

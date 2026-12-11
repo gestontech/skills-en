@@ -1,6 +1,6 @@
 ---
 name: permissions-minimal
-description: Minimal permissions. Category: Mobile apps.
+description: "Minimal permissions. Category: Mobile apps."
 ---
 
 # permissions-minimal

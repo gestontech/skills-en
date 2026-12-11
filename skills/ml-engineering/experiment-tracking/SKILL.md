@@ -1,6 +1,6 @@
 ---
 name: experiment-tracking
-description: Track experiments. Category: Machine learning engineering.
+description: "Track experiments. Category: Machine learning engineering."
 ---
 
 # experiment-tracking

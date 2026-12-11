@@ -1,6 +1,6 @@
 ---
 name: seo-basics
-description: Search engine basics. Category: Websites.
+description: "Search engine basics. Category: Websites."
 ---
 
 # seo-basics

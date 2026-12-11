@@ -1,6 +1,6 @@
 ---
 name: investor-updates
-description: Keep backers informed. Category: Startups & business.
+description: "Keep backers informed. Category: Startups & business."
 ---
 
 # investor-updates

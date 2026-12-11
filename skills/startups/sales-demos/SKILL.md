@@ -1,6 +1,6 @@
 ---
 name: sales-demos
-description: Demos that close. Category: Startups & business.
+description: "Demos that close. Category: Startups & business."
 ---
 
 # sales-demos

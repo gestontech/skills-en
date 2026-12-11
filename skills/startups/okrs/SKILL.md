@@ -1,6 +1,6 @@
 ---
 name: okrs
-description: Set goals that steer. Category: Startups & business.
+description: "Set goals that steer. Category: Startups & business."
 ---
 
 # okrs

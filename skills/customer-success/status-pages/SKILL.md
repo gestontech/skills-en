@@ -1,6 +1,6 @@
 ---
 name: status-pages
-description: Communicate incidents publicly. Category: Customer success.
+description: "Communicate incidents publicly. Category: Customer success."
 ---
 
 # status-pages

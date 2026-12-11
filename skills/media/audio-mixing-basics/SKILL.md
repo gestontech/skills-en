@@ -1,6 +1,6 @@
 ---
 name: audio-mixing-basics
-description: Clean, balanced audio. Category: Video, audio & creative.
+description: "Clean, balanced audio. Category: Video, audio & creative."
 ---
 
 # audio-mixing-basics

@@ -1,6 +1,6 @@
 ---
 name: backlink-basics
-description: Earn links honestly. Category: Search optimization.
+description: "Earn links honestly. Category: Search optimization."
 ---
 
 # backlink-basics

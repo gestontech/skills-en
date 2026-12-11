@@ -1,6 +1,6 @@
 ---
 name: microservices-tradeoffs
-description: Weigh service splits honestly. Category: Software architecture.
+description: "Weigh service splits honestly. Category: Software architecture."
 ---
 
 # microservices-tradeoffs

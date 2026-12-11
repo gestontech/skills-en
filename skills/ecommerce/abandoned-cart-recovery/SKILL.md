@@ -1,6 +1,6 @@
 ---
 name: abandoned-cart-recovery
-description: Recover lost sales respectfully. Category: E-commerce.
+description: "Recover lost sales respectfully. Category: E-commerce."
 ---
 
 # abandoned-cart-recovery

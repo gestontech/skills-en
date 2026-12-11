@@ -1,6 +1,6 @@
 ---
 name: customer-discovery-calls
-description: Learn before you build. Category: Startups & business.
+description: "Learn before you build. Category: Startups & business."
 ---
 
 # customer-discovery-calls

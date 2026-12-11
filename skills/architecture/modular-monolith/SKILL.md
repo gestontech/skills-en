@@ -1,6 +1,6 @@
 ---
 name: modular-monolith
-description: Start with one well-structured app. Category: Software architecture.
+description: "Start with one well-structured app. Category: Software architecture."
 ---
 
 # modular-monolith

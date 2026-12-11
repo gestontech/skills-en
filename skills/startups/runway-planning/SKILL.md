@@ -1,6 +1,6 @@
 ---
 name: runway-planning
-description: Plan cash. Category: Startups & business.
+description: "Plan cash. Category: Startups & business."
 ---
 
 # runway-planning

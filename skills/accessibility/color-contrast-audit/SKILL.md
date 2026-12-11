@@ -1,6 +1,6 @@
 ---
 name: color-contrast-audit
-description: Audit color contrast. Category: Accessibility.
+description: "Audit color contrast. Category: Accessibility."
 ---
 
 # color-contrast-audit

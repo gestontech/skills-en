@@ -1,6 +1,6 @@
 ---
 name: on-page-seo
-description: Optimize each page. Category: Search optimization.
+description: "Optimize each page. Category: Search optimization."
 ---
 
 # on-page-seo

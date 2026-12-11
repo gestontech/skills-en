@@ -1,6 +1,6 @@
 ---
 name: partitioning-tables
-description: Split large tables. Category: Databases.
+description: "Split large tables. Category: Databases."
 ---
 
 # partitioning-tables

@@ -1,6 +1,6 @@
 ---
 name: api-documentation
-description: Documentation developers love. Category: API design.
+description: "Documentation developers love. Category: API design."
 ---
 
 # api-documentation

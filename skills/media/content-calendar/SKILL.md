@@ -1,6 +1,6 @@
 ---
 name: content-calendar
-description: Plan creative output. Category: Video, audio & creative.
+description: "Plan creative output. Category: Video, audio & creative."
 ---
 
 # content-calendar

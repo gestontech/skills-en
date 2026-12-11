@@ -1,6 +1,6 @@
 ---
 name: technical-seo-audit
-description: Fix crawling and indexing problems. Category: Search optimization.
+description: "Fix crawling and indexing problems. Category: Search optimization."
 ---
 
 # technical-seo-audit

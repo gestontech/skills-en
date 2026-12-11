@@ -1,6 +1,6 @@
 ---
 name: captions-and-transcripts
-description: Make media accessible. Category: Accessibility.
+description: "Make media accessible. Category: Accessibility."
 ---
 
 # captions-and-transcripts

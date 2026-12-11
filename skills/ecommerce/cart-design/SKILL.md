@@ -1,6 +1,6 @@
 ---
 name: cart-design
-description: A cart people finish. Category: E-commerce.
+description: "A cart people finish. Category: E-commerce."
 ---
 
 # cart-design

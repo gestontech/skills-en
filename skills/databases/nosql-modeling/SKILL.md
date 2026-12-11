@@ -1,6 +1,6 @@
 ---
 name: nosql-modeling
-description: Model for document stores. Category: Databases.
+description: "Model for document stores. Category: Databases."
 ---
 
 # nosql-modeling

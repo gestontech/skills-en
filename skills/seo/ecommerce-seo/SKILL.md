@@ -1,6 +1,6 @@
 ---
 name: ecommerce-seo
-description: Optimize shop pages. Category: Search optimization.
+description: "Optimize shop pages. Category: Search optimization."
 ---
 
 # ecommerce-seo

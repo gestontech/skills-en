@@ -1,6 +1,6 @@
 ---
 name: model-evaluation
-description: Evaluate honestly. Category: Machine learning engineering.
+description: "Evaluate honestly. Category: Machine learning engineering."
 ---
 
 # model-evaluation

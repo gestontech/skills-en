@@ -1,6 +1,6 @@
 ---
 name: unit-economics
-description: Know whether each sale makes money. Category: Startups & business.
+description: "Know whether each sale makes money. Category: Startups & business."
 ---
 
 # unit-economics

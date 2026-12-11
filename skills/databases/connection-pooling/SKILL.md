@@ -1,6 +1,6 @@
 ---
 name: connection-pooling
-description: Pool connections properly. Category: Databases.
+description: "Pool connections properly. Category: Databases."
 ---
 
 # connection-pooling

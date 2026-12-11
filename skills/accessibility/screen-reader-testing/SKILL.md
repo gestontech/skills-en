@@ -1,6 +1,6 @@
 ---
 name: screen-reader-testing
-description: Test with assistive technology. Category: Accessibility.
+description: "Test with assistive technology. Category: Accessibility."
 ---
 
 # screen-reader-testing

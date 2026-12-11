@@ -1,6 +1,6 @@
 ---
 name: openapi-contracts
-description: Contract-first APIs. Category: API design.
+description: "Contract-first APIs. Category: API design."
 ---
 
 # openapi-contracts

@@ -1,6 +1,6 @@
 ---
 name: escalation-paths
-description: Escalate without drama. Category: Customer success.
+description: "Escalate without drama. Category: Customer success."
 ---
 
 # escalation-paths

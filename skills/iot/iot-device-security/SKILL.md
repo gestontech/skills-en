@@ -1,6 +1,6 @@
 ---
 name: iot-device-security
-description: Secure connected devices. Category: Hardware & IoT.
+description: "Secure connected devices. Category: Hardware & IoT."
 ---
 
 # iot-device-security

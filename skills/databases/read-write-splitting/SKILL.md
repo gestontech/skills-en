@@ -1,6 +1,6 @@
 ---
 name: read-write-splitting
-description: Split reads and writes carefully. Category: Databases.
+description: "Split reads and writes carefully. Category: Databases."
 ---
 
 # read-write-splitting

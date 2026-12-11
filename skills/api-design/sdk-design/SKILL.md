@@ -1,6 +1,6 @@
 ---
 name: sdk-design
-description: Client libraries that feel native. Category: API design.
+description: "Client libraries that feel native. Category: API design."
 ---
 
 # sdk-design

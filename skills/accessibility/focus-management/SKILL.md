@@ -1,6 +1,6 @@
 ---
 name: focus-management
-description: Move focus on purpose. Category: Accessibility.
+description: "Move focus on purpose. Category: Accessibility."
 ---
 
 # focus-management

@@ -1,6 +1,6 @@
 ---
 name: returns-process
-description: Easy returns. Category: E-commerce.
+description: "Easy returns. Category: E-commerce."
 ---
 
 # returns-process

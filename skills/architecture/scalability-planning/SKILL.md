@@ -1,6 +1,6 @@
 ---
 name: scalability-planning
-description: Plan capacity with numbers. Category: Software architecture.
+description: "Plan capacity with numbers. Category: Software architecture."
 ---
 
 # scalability-planning

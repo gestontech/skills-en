@@ -1,6 +1,6 @@
 ---
 name: capacity-planning
-description: Plan resources ahead. Category: Software architecture.
+description: "Plan resources ahead. Category: Software architecture."
 ---
 
 # capacity-planning

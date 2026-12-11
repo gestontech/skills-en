@@ -1,6 +1,6 @@
 ---
 name: community-building
-description: Grow a helpful community. Category: Customer success.
+description: "Grow a helpful community. Category: Customer success."
 ---
 
 # community-building

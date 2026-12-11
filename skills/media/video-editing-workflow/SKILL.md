@@ -1,6 +1,6 @@
 ---
 name: video-editing-workflow
-description: Edit efficiently. Category: Video, audio & creative.
+description: "Edit efficiently. Category: Video, audio & creative."
 ---
 
 # video-editing-workflow

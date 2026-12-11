@@ -1,6 +1,6 @@
 ---
 name: changelog-writing
-description: Changelogs that inform. Category: Content & marketing.
+description: "Changelogs that inform. Category: Content & marketing."
 ---
 
 # changelog-writing

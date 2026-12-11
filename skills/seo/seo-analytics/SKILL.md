@@ -1,6 +1,6 @@
 ---
 name: seo-analytics
-description: Measure search results. Category: Search optimization.
+description: "Measure search results. Category: Search optimization."
 ---
 
 # seo-analytics

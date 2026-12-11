@@ -24,7 +24,10 @@ def front_matter(text):
         for line in m.group(1).splitlines():
             if ":" in line:
                 k, v = line.split(":", 1)
-                data[k.strip()] = v.strip()
+                v = v.strip()
+                if len(v) >= 2 and v[0] == v[-1] and v[0] in "\"'":
+                    v = v[1:-1].replace('\\"', '"').replace("\\\\", "\\")
+                data[k.strip()] = v
     return data
 
 

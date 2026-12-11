@@ -1,6 +1,6 @@
 ---
 name: architecture-decision-records
-description: Record decisions. Category: Software architecture.
+description: "Record decisions. Category: Software architecture."
 ---
 
 # architecture-decision-records

@@ -1,6 +1,6 @@
 ---
 name: webhook-design
-description: Design webhooks consumers can trust. Category: API design.
+description: "Design webhooks consumers can trust. Category: API design."
 ---
 
 # webhook-design

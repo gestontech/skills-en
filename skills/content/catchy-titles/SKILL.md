@@ -1,6 +1,6 @@
 ---
 name: catchy-titles
-description: Titles that make people click. Category: Content & marketing.
+description: "Titles that make people click. Category: Content & marketing."
 ---
 
 # catchy-titles

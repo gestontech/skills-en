@@ -1,6 +1,6 @@
 ---
 name: onboarding-emails
-description: Welcome new users. Category: Customer success.
+description: "Welcome new users. Category: Customer success."
 ---
 
 # onboarding-emails

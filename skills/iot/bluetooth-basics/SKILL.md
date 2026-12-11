@@ -1,6 +1,6 @@
 ---
 name: bluetooth-basics
-description: Reliable Bluetooth Low Energy. Category: Hardware & IoT.
+description: "Reliable Bluetooth Low Energy. Category: Hardware & IoT."
 ---
 
 # bluetooth-basics

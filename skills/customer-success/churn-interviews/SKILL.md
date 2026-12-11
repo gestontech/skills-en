@@ -1,6 +1,6 @@
 ---
 name: churn-interviews
-description: Learn why people leave. Category: Customer success.
+description: "Learn why people leave. Category: Customer success."
 ---
 
 # churn-interviews

@@ -1,6 +1,6 @@
 ---
 name: dataset-versioning
-description: Version your data. Category: Machine learning engineering.
+description: "Version your data. Category: Machine learning engineering."
 ---
 
 # dataset-versioning

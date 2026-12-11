@@ -1,6 +1,6 @@
 ---
 name: store-screenshots
-description: Store screenshots that sell. Category: Mobile apps.
+description: "Store screenshots that sell. Category: Mobile apps."
 ---
 
 # store-screenshots

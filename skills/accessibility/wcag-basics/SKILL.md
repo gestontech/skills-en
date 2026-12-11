@@ -1,6 +1,6 @@
 ---
 name: wcag-basics
-description: Apply the core accessibility guidelines. Category: Accessibility.
+description: "Apply the core accessibility guidelines. Category: Accessibility."
 ---
 
 # wcag-basics

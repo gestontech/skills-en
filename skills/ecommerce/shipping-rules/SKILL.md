@@ -1,6 +1,6 @@
 ---
 name: shipping-rules
-description: Clear shipping. Category: E-commerce.
+description: "Clear shipping. Category: E-commerce."
 ---
 
 # shipping-rules

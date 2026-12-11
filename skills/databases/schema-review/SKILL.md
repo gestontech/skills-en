@@ -1,6 +1,6 @@
 ---
 name: schema-review
-description: Review schema changes. Category: Databases.
+description: "Review schema changes. Category: Databases."
 ---
 
 # schema-review

@@ -1,6 +1,6 @@
 ---
 name: resource-modeling
-description: Model resources clearly. Category: API design.
+description: "Model resources clearly. Category: API design."
 ---
 
 # resource-modeling

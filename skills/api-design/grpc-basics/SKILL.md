@@ -1,6 +1,6 @@
 ---
 name: grpc-basics
-description: Use gRPC well. Category: API design.
+description: "Use gRPC well. Category: API design."
 ---
 
 # grpc-basics

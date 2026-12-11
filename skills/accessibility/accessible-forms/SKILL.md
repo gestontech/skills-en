@@ -1,6 +1,6 @@
 ---
 name: accessible-forms
-description: Forms everyone can complete. Category: Accessibility.
+description: "Forms everyone can complete. Category: Accessibility."
 ---
 
 # accessible-forms

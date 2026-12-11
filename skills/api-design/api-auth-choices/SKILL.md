@@ -1,6 +1,6 @@
 ---
 name: api-auth-choices
-description: Pick an authentication method. Category: API design.
+description: "Pick an authentication method. Category: API design."
 ---
 
 # api-auth-choices

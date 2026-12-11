@@ -1,6 +1,6 @@
 ---
 name: knowledge-base
-description: Self-service help that works. Category: Customer success.
+description: "Self-service help that works. Category: Customer success."
 ---
 
 # knowledge-base

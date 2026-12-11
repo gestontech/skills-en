@@ -1,6 +1,6 @@
 ---
 name: podcast-production
-description: Produce a podcast. Category: Video, audio & creative.
+description: "Produce a podcast. Category: Video, audio & creative."
 ---
 
 # podcast-production

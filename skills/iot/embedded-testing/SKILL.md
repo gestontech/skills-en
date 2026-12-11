@@ -1,6 +1,6 @@
 ---
 name: embedded-testing
-description: Test firmware. Category: Hardware & IoT.
+description: "Test firmware. Category: Hardware & IoT."
 ---
 
 # embedded-testing

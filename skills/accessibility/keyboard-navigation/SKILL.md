@@ -1,6 +1,6 @@
 ---
 name: keyboard-navigation
-description: Make everything usable without a mouse. Category: Accessibility.
+description: "Make everything usable without a mouse. Category: Accessibility."
 ---
 
 # keyboard-navigation

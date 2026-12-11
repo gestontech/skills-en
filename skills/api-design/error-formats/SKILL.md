@@ -1,6 +1,6 @@
 ---
 name: error-formats
-description: Return useful errors. Category: API design.
+description: "Return useful errors. Category: API design."
 ---
 
 # error-formats

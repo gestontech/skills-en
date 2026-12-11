@@ -1,6 +1,6 @@
 ---
 name: low-power-design
-description: Make batteries last. Category: Hardware & IoT.
+description: "Make batteries last. Category: Hardware & IoT."
 ---
 
 # low-power-design

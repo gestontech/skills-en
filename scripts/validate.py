@@ -29,7 +29,14 @@ def parse_front_matter(text):
     for line in m.group(1).splitlines():
         if ":" in line:
             k, v = line.split(":", 1)
-            data[k.strip()] = v.strip()
+            v = v.strip()
+            if len(v) >= 2 and v[0] == v[-1] and v[0] in "\"'":
+                v = v[1:-1].replace('\\"', '"').replace("\\\\", "\\")
+            elif re.search(r":(\s|$)", v):
+                data.setdefault("_yaml_errors", []).append(
+                    f"value of '{k.strip()}' contains ': ' and must be quoted"
+                )
+            data[k.strip()] = v
     return data
 
 
@@ -49,6 +56,8 @@ def check_skill(d):
     if fm is None:
         errors.append(f"{rel(skill)}: missing front matter (--- ... ---)")
     else:
+        for msg in fm.get("_yaml_errors", []):
+            errors.append(f"{rel(skill)}: invalid YAML, {msg}")
         if fm.get("name") != d.name:
             errors.append(
                 f"{rel(skill)}: front matter name '{fm.get('name')}' "

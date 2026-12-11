@@ -1,6 +1,6 @@
 ---
 name: support-playbooks
-description: Handle common cases consistently. Category: Customer success.
+description: "Handle common cases consistently. Category: Customer success."
 ---
 
 # support-playbooks

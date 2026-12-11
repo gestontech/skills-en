@@ -1,6 +1,6 @@
 ---
 name: color-grading-basics
-description: Consistent color. Category: Video, audio & creative.
+description: "Consistent color. Category: Video, audio & creative."
 ---
 
 # color-grading-basics

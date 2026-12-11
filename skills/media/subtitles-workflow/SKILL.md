@@ -1,6 +1,6 @@
 ---
 name: subtitles-workflow
-description: Subtitles that read well. Category: Video, audio & creative.
+description: "Subtitles that read well. Category: Video, audio & creative."
 ---
 
 # subtitles-workflow

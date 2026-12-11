@@ -1,6 +1,6 @@
 ---
 name: content-clusters
-description: Organize topics for authority. Category: Search optimization.
+description: "Organize topics for authority. Category: Search optimization."
 ---
 
 # content-clusters

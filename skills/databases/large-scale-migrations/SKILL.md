@@ -1,6 +1,6 @@
 ---
 name: large-scale-migrations
-description: Migrate big tables safely. Category: Databases.
+description: "Migrate big tables safely. Category: Databases."
 ---
 
 # large-scale-migrations

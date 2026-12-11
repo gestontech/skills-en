@@ -1,6 +1,6 @@
 ---
 name: caching-layers
-description: Layer caches deliberately. Category: Software architecture.
+description: "Layer caches deliberately. Category: Software architecture."
 ---
 
 # caching-layers

@@ -1,6 +1,6 @@
 ---
 name: full-text-search-tuning
-description: Improve search relevance. Category: Databases.
+description: "Improve search relevance. Category: Databases."
 ---
 
 # full-text-search-tuning

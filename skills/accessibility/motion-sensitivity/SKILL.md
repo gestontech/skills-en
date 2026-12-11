@@ -1,6 +1,6 @@
 ---
 name: motion-sensitivity
-description: Respect motion preferences. Category: Accessibility.
+description: "Respect motion preferences. Category: Accessibility."
 ---
 
 # motion-sensitivity

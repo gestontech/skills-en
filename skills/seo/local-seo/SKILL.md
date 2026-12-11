@@ -1,6 +1,6 @@
 ---
 name: local-seo
-description: Be found nearby. Category: Search optimization.
+description: "Be found nearby. Category: Search optimization."
 ---
 
 # local-seo

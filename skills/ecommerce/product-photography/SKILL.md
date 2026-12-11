@@ -1,6 +1,6 @@
 ---
 name: product-photography
-description: Photos that convert. Category: E-commerce.
+description: "Photos that convert. Category: E-commerce."
 ---
 
 # product-photography

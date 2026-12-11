@@ -1,6 +1,6 @@
 ---
 name: tech-debt-management
-description: Manage technical debt. Category: Software architecture.
+description: "Manage technical debt. Category: Software architecture."
 ---
 
 # tech-debt-management

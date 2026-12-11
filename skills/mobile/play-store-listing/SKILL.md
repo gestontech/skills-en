@@ -1,6 +1,6 @@
 ---
 name: play-store-listing
-description: A Google Play listing that converts. Category: Mobile apps.
+description: "A Google Play listing that converts. Category: Mobile apps."
 ---
 
 # play-store-listing

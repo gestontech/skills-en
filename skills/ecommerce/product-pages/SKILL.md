@@ -1,6 +1,6 @@
 ---
 name: product-pages
-description: Product pages that sell. Category: E-commerce.
+description: "Product pages that sell. Category: E-commerce."
 ---
 
 # product-pages

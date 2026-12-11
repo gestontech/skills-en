@@ -1,6 +1,6 @@
 ---
 name: replication-basics
-description: Replicate for resilience and reads. Category: Databases.
+description: "Replicate for resilience and reads. Category: Databases."
 ---
 
 # replication-basics

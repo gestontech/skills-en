@@ -1,6 +1,6 @@
 ---
 name: edge-gateways
-description: Aggregate at the edge. Category: Hardware & IoT.
+description: "Aggregate at the edge. Category: Hardware & IoT."
 ---
 
 # edge-gateways

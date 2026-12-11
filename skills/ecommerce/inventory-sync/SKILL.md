@@ -1,6 +1,6 @@
 ---
 name: inventory-sync
-description: Keep stock accurate. Category: E-commerce.
+description: "Keep stock accurate. Category: E-commerce."
 ---
 
 # inventory-sync

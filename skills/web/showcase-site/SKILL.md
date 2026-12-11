@@ -1,6 +1,6 @@
 ---
 name: showcase-site
-description: One-page site that converts. Category: Websites.
+description: "One-page site that converts. Category: Websites."
 ---
 
 # showcase-site

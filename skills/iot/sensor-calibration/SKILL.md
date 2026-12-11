@@ -1,6 +1,6 @@
 ---
 name: sensor-calibration
-description: Trust your measurements. Category: Hardware & IoT.
+description: "Trust your measurements. Category: Hardware & IoT."
 ---
 
 # sensor-calibration

@@ -1,6 +1,6 @@
 ---
 name: tax-and-compliance-checklist
-description: Check tax and consumer rules. Category: E-commerce.
+description: "Check tax and consumer rules. Category: E-commerce."
 ---
 
 # tax-and-compliance-checklist

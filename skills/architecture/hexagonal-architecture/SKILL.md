@@ -1,6 +1,6 @@
 ---
 name: hexagonal-architecture
-description: Isolate core logic. Category: Software architecture.
+description: "Isolate core logic. Category: Software architecture."
 ---
 
 # hexagonal-architecture

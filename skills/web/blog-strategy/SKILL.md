@@ -1,6 +1,6 @@
 ---
 name: blog-strategy
-description: A blog that earns traffic. Category: Websites.
+description: "A blog that earns traffic. Category: Websites."
 ---
 
 # blog-strategy

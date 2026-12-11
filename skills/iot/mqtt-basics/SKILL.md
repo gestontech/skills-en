@@ -1,6 +1,6 @@
 ---
 name: mqtt-basics
-description: Messaging for devices. Category: Hardware & IoT.
+description: "Messaging for devices. Category: Hardware & IoT."
 ---
 
 # mqtt-basics

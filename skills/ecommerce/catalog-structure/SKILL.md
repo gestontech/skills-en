@@ -1,6 +1,6 @@
 ---
 name: catalog-structure
-description: Organize products. Category: E-commerce.
+description: "Organize products. Category: E-commerce."
 ---
 
 # catalog-structure

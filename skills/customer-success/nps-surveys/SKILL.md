@@ -1,6 +1,6 @@
 ---
 name: nps-surveys
-description: Measure satisfaction fairly. Category: Customer success.
+description: "Measure satisfaction fairly. Category: Customer success."
 ---
 
 # nps-surveys

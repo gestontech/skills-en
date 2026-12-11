@@ -1,6 +1,6 @@
 ---
 name: inference-serving
-description: Serve models reliably. Category: Machine learning engineering.
+description: "Serve models reliably. Category: Machine learning engineering."
 ---
 
 # inference-serving

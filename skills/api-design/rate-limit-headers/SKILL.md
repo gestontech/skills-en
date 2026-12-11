@@ -1,6 +1,6 @@
 ---
 name: rate-limit-headers
-description: Communicate limits. Category: API design.
+description: "Communicate limits. Category: API design."
 ---
 
 # rate-limit-headers
