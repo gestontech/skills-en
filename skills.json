@@ -1,0 +1,1329 @@
+{
+  "total": 109,
+  "categories": {
+    "accessibility": 10,
+    "api-design": 10,
+    "architecture": 10,
+    "content": 2,
+    "customer-success": 8,
+    "databases": 10,
+    "ecommerce": 10,
+    "iot": 8,
+    "media": 8,
+    "ml-engineering": 8,
+    "mobile": 4,
+    "seo": 10,
+    "startups": 8,
+    "web": 3
+  },
+  "skills": [
+    {
+      "name": "accessible-documents",
+      "category": "accessibility",
+      "description": "Accessible PDFs and documents. Category: Accessibility.",
+      "path": "skills/accessibility/accessible-documents",
+      "files": [
+        "CHECKLIST.md",
+        "EVALS.md",
+        "EXAMPLE.md",
+        "SKILL.md"
+      ]
+    },
+    {
+      "name": "accessible-forms",
+      "category": "accessibility",
+      "description": "Forms everyone can complete. Category: Accessibility.",
+      "path": "skills/accessibility/accessible-forms",
+      "files": [
+        "CHECKLIST.md",
+        "EVALS.md",
+        "EXAMPLE.md",
+        "SKILL.md"
+      ]
+    },
+    {
+      "name": "captions-and-transcripts",
+      "category": "accessibility",
+      "description": "Make media accessible. Category: Accessibility.",
+      "path": "skills/accessibility/captions-and-transcripts",
+      "files": [
+        "CHECKLIST.md",
+        "EVALS.md",
+        "EXAMPLE.md",
+        "SKILL.md"
+      ]
+    },
+    {
+      "name": "color-contrast-audit",
+      "category": "accessibility",
+      "description": "Audit color contrast. Category: Accessibility.",
+      "path": "skills/accessibility/color-contrast-audit",
+      "files": [
+        "CHECKLIST.md",
+        "EVALS.md",
+        "EXAMPLE.md",
+        "SKILL.md"
+      ]
+    },
+    {
+      "name": "focus-management",
+      "category": "accessibility",
+      "description": "Move focus on purpose. Category: Accessibility.",
+      "path": "skills/accessibility/focus-management",
+      "files": [
+        "CHECKLIST.md",
+        "EVALS.md",
+        "EXAMPLE.md",
+        "SKILL.md"
+      ]
+    },
+    {
+      "name": "inclusive-language",
+      "category": "accessibility",
+      "description": "Write for everyone. Category: Accessibility.",
+      "path": "skills/accessibility/inclusive-language",
+      "files": [
+        "CHECKLIST.md",
+        "EVALS.md",
+        "EXAMPLE.md",
+        "SKILL.md"
+      ]
+    },
+    {
+      "name": "keyboard-navigation",
+      "category": "accessibility",
+      "description": "Make everything usable without a mouse. Category: Accessibility.",
+      "path": "skills/accessibility/keyboard-navigation",
+      "files": [
+        "CHECKLIST.md",
+        "EVALS.md",
+        "EXAMPLE.md",
+        "SKILL.md"
+      ]
+    },
+    {
+      "name": "motion-sensitivity",
+      "category": "accessibility",
+      "description": "Respect motion preferences. Category: Accessibility.",
+      "path": "skills/accessibility/motion-sensitivity",
+      "files": [
+        "CHECKLIST.md",
+        "EVALS.md",
+        "EXAMPLE.md",
+        "SKILL.md"
+      ]
+    },
+    {
+      "name": "screen-reader-testing",
+      "category": "accessibility",
+      "description": "Test with assistive technology. Category: Accessibility.",
+      "path": "skills/accessibility/screen-reader-testing",
+      "files": [
+        "CHECKLIST.md",
+        "EVALS.md",
+        "EXAMPLE.md",
+        "SKILL.md"
+      ]
+    },
+    {
+      "name": "wcag-basics",
+      "category": "accessibility",
+      "description": "Apply the core accessibility guidelines. Category: Accessibility.",
+      "path": "skills/accessibility/wcag-basics",
+      "files": [
+        "CHECKLIST.md",
+        "EVALS.md",
+        "EXAMPLE.md",
+        "SKILL.md"
+      ]
+    },
+    {
+      "name": "api-auth-choices",
+      "category": "api-design",
+      "description": "Pick an authentication method. Category: API design.",
+      "path": "skills/api-design/api-auth-choices",
+      "files": [
+        "CHECKLIST.md",
+        "EVALS.md",
+        "EXAMPLE.md",
+        "SKILL.md"
+      ]
+    },
+    {
+      "name": "api-documentation",
+      "category": "api-design",
+      "description": "Documentation developers love. Category: API design.",
+      "path": "skills/api-design/api-documentation",
+      "files": [
+        "CHECKLIST.md",
+        "EVALS.md",
+        "EXAMPLE.md",
+        "SKILL.md"
+      ]
+    },
+    {
+      "name": "error-formats",
+      "category": "api-design",
+      "description": "Return useful errors. Category: API design.",
+      "path": "skills/api-design/error-formats",
+      "files": [
+        "CHECKLIST.md",
+        "EVALS.md",
+        "EXAMPLE.md",
+        "SKILL.md"
+      ]
+    },
+    {
+      "name": "graphql-basics",
+      "category": "api-design",
+      "description": "Use GraphQL well. Category: API design.",
+      "path": "skills/api-design/graphql-basics",
+      "files": [
+        "CHECKLIST.md",
+        "EVALS.md",
+        "EXAMPLE.md",
+        "SKILL.md"
+      ]
+    },
+    {
+      "name": "grpc-basics",
+      "category": "api-design",
+      "description": "Use gRPC well. Category: API design.",
+      "path": "skills/api-design/grpc-basics",
+      "files": [
+        "CHECKLIST.md",
+        "EVALS.md",
+        "EXAMPLE.md",
+        "SKILL.md"
+      ]
+    },
+    {
+      "name": "openapi-contracts",
+      "category": "api-design",
+      "description": "Contract-first APIs. Category: API design.",
+      "path": "skills/api-design/openapi-contracts",
+      "files": [
+        "CHECKLIST.md",
+        "EVALS.md",
+        "EXAMPLE.md",
+        "SKILL.md"
+      ]
+    },
+    {
+      "name": "rate-limit-headers",
+      "category": "api-design",
+      "description": "Communicate limits. Category: API design.",
+      "path": "skills/api-design/rate-limit-headers",
+      "files": [
+        "CHECKLIST.md",
+        "EVALS.md",
+        "EXAMPLE.md",
+        "SKILL.md"
+      ]
+    },
+    {
+      "name": "resource-modeling",
+      "category": "api-design",
+      "description": "Model resources clearly. Category: API design.",
+      "path": "skills/api-design/resource-modeling",
+      "files": [
+        "CHECKLIST.md",
+        "EVALS.md",
+        "EXAMPLE.md",
+        "SKILL.md"
+      ]
+    },
+    {
+      "name": "sdk-design",
+      "category": "api-design",
+      "description": "Client libraries that feel native. Category: API design.",
+      "path": "skills/api-design/sdk-design",
+      "files": [
+        "CHECKLIST.md",
+        "EVALS.md",
+        "EXAMPLE.md",
+        "SKILL.md"
+      ]
+    },
+    {
+      "name": "webhook-design",
+      "category": "api-design",
+      "description": "Design webhooks consumers can trust. Category: API design.",
+      "path": "skills/api-design/webhook-design",
+      "files": [
+        "CHECKLIST.md",
+        "EVALS.md",
+        "EXAMPLE.md",
+        "SKILL.md"
+      ]
+    },
+    {
+      "name": "architecture-decision-records",
+      "category": "architecture",
+      "description": "Record decisions. Category: Software architecture.",
+      "path": "skills/architecture/architecture-decision-records",
+      "files": [
+        "CHECKLIST.md",
+        "EVALS.md",
+        "EXAMPLE.md",
+        "SKILL.md"
+      ]
+    },
+    {
+      "name": "caching-layers",
+      "category": "architecture",
+      "description": "Layer caches deliberately. Category: Software architecture.",
+      "path": "skills/architecture/caching-layers",
+      "files": [
+        "CHECKLIST.md",
+        "EVALS.md",
+        "EXAMPLE.md",
+        "SKILL.md"
+      ]
+    },
+    {
+      "name": "capacity-planning",
+      "category": "architecture",
+      "description": "Plan resources ahead. Category: Software architecture.",
+      "path": "skills/architecture/capacity-planning",
+      "files": [
+        "CHECKLIST.md",
+        "EVALS.md",
+        "EXAMPLE.md",
+        "SKILL.md"
+      ]
+    },
+    {
+      "name": "domain-modeling",
+      "category": "architecture",
+      "description": "Model the business, not the tables. Category: Software architecture.",
+      "path": "skills/architecture/domain-modeling",
+      "files": [
+        "CHECKLIST.md",
+        "EVALS.md",
+        "EXAMPLE.md",
+        "SKILL.md"
+      ]
+    },
+    {
+      "name": "event-driven-basics",
+      "category": "architecture",
+      "description": "Use events deliberately. Category: Software architecture.",
+      "path": "skills/architecture/event-driven-basics",
+      "files": [
+        "CHECKLIST.md",
+        "EVALS.md",
+        "EXAMPLE.md",
+        "SKILL.md"
+      ]
+    },
+    {
+      "name": "hexagonal-architecture",
+      "category": "architecture",
+      "description": "Isolate core logic. Category: Software architecture.",
+      "path": "skills/architecture/hexagonal-architecture",
+      "files": [
+        "CHECKLIST.md",
+        "EVALS.md",
+        "EXAMPLE.md",
+        "SKILL.md"
+      ]
+    },
+    {
+      "name": "microservices-tradeoffs",
+      "category": "architecture",
+      "description": "Weigh service splits honestly. Category: Software architecture.",
+      "path": "skills/architecture/microservices-tradeoffs",
+      "files": [
+        "CHECKLIST.md",
+        "EVALS.md",
+        "EXAMPLE.md",
+        "SKILL.md"
+      ]
+    },
+    {
+      "name": "modular-monolith",
+      "category": "architecture",
+      "description": "Start with one well-structured app. Category: Software architecture.",
+      "path": "skills/architecture/modular-monolith",
+      "files": [
+        "CHECKLIST.md",
+        "EVALS.md",
+        "EXAMPLE.md",
+        "SKILL.md"
+      ]
+    },
+    {
+      "name": "scalability-planning",
+      "category": "architecture",
+      "description": "Plan capacity with numbers. Category: Software architecture.",
+      "path": "skills/architecture/scalability-planning",
+      "files": [
+        "CHECKLIST.md",
+        "EVALS.md",
+        "EXAMPLE.md",
+        "SKILL.md"
+      ]
+    },
+    {
+      "name": "tech-debt-management",
+      "category": "architecture",
+      "description": "Manage technical debt. Category: Software architecture.",
+      "path": "skills/architecture/tech-debt-management",
+      "files": [
+        "CHECKLIST.md",
+        "EVALS.md",
+        "EXAMPLE.md",
+        "SKILL.md"
+      ]
+    },
+    {
+      "name": "catchy-titles",
+      "category": "content",
+      "description": "Titles that make people click. Category: Content & marketing.",
+      "path": "skills/content/catchy-titles",
+      "files": [
+        "CHECKLIST.md",
+        "EVALS.md",
+        "EXAMPLE.md",
+        "SKILL.md"
+      ]
+    },
+    {
+      "name": "changelog-writing",
+      "category": "content",
+      "description": "Changelogs that inform. Category: Content & marketing.",
+      "path": "skills/content/changelog-writing",
+      "files": [
+        "CHECKLIST.md",
+        "EVALS.md",
+        "EXAMPLE.md",
+        "SKILL.md"
+      ]
+    },
+    {
+      "name": "churn-interviews",
+      "category": "customer-success",
+      "description": "Learn why people leave. Category: Customer success.",
+      "path": "skills/customer-success/churn-interviews",
+      "files": [
+        "CHECKLIST.md",
+        "EVALS.md",
+        "EXAMPLE.md",
+        "SKILL.md"
+      ]
+    },
+    {
+      "name": "community-building",
+      "category": "customer-success",
+      "description": "Grow a helpful community. Category: Customer success.",
+      "path": "skills/customer-success/community-building",
+      "files": [
+        "CHECKLIST.md",
+        "EVALS.md",
+        "EXAMPLE.md",
+        "SKILL.md"
+      ]
+    },
+    {
+      "name": "escalation-paths",
+      "category": "customer-success",
+      "description": "Escalate without drama. Category: Customer success.",
+      "path": "skills/customer-success/escalation-paths",
+      "files": [
+        "CHECKLIST.md",
+        "EVALS.md",
+        "EXAMPLE.md",
+        "SKILL.md"
+      ]
+    },
+    {
+      "name": "knowledge-base",
+      "category": "customer-success",
+      "description": "Self-service help that works. Category: Customer success.",
+      "path": "skills/customer-success/knowledge-base",
+      "files": [
+        "CHECKLIST.md",
+        "EVALS.md",
+        "EXAMPLE.md",
+        "SKILL.md"
+      ]
+    },
+    {
+      "name": "nps-surveys",
+      "category": "customer-success",
+      "description": "Measure satisfaction fairly. Category: Customer success.",
+      "path": "skills/customer-success/nps-surveys",
+      "files": [
+        "CHECKLIST.md",
+        "EVALS.md",
+        "EXAMPLE.md",
+        "SKILL.md"
+      ]
+    },
+    {
+      "name": "onboarding-emails",
+      "category": "customer-success",
+      "description": "Welcome new users. Category: Customer success.",
+      "path": "skills/customer-success/onboarding-emails",
+      "files": [
+        "CHECKLIST.md",
+        "EVALS.md",
+        "EXAMPLE.md",
+        "SKILL.md"
+      ]
+    },
+    {
+      "name": "status-pages",
+      "category": "customer-success",
+      "description": "Communicate incidents publicly. Category: Customer success.",
+      "path": "skills/customer-success/status-pages",
+      "files": [
+        "CHECKLIST.md",
+        "EVALS.md",
+        "EXAMPLE.md",
+        "SKILL.md"
+      ]
+    },
+    {
+      "name": "support-playbooks",
+      "category": "customer-success",
+      "description": "Handle common cases consistently. Category: Customer success.",
+      "path": "skills/customer-success/support-playbooks",
+      "files": [
+        "CHECKLIST.md",
+        "EVALS.md",
+        "EXAMPLE.md",
+        "SKILL.md"
+      ]
+    },
+    {
+      "name": "connection-pooling",
+      "category": "databases",
+      "description": "Pool connections properly. Category: Databases.",
+      "path": "skills/databases/connection-pooling",
+      "files": [
+        "CHECKLIST.md",
+        "EVALS.md",
+        "EXAMPLE.md",
+        "SKILL.md"
+      ]
+    },
+    {
+      "name": "data-archiving",
+      "category": "databases",
+      "description": "Archive old data. Category: Databases.",
+      "path": "skills/databases/data-archiving",
+      "files": [
+        "CHECKLIST.md",
+        "EVALS.md",
+        "EXAMPLE.md",
+        "SKILL.md"
+      ]
+    },
+    {
+      "name": "full-text-search-tuning",
+      "category": "databases",
+      "description": "Improve search relevance. Category: Databases.",
+      "path": "skills/databases/full-text-search-tuning",
+      "files": [
+        "CHECKLIST.md",
+        "EVALS.md",
+        "EXAMPLE.md",
+        "SKILL.md"
+      ]
+    },
+    {
+      "name": "large-scale-migrations",
+      "category": "databases",
+      "description": "Migrate big tables safely. Category: Databases.",
+      "path": "skills/databases/large-scale-migrations",
+      "files": [
+        "CHECKLIST.md",
+        "EVALS.md",
+        "EXAMPLE.md",
+        "SKILL.md"
+      ]
+    },
+    {
+      "name": "nosql-modeling",
+      "category": "databases",
+      "description": "Model for document stores. Category: Databases.",
+      "path": "skills/databases/nosql-modeling",
+      "files": [
+        "CHECKLIST.md",
+        "EVALS.md",
+        "EXAMPLE.md",
+        "SKILL.md"
+      ]
+    },
+    {
+      "name": "partitioning-tables",
+      "category": "databases",
+      "description": "Split large tables. Category: Databases.",
+      "path": "skills/databases/partitioning-tables",
+      "files": [
+        "CHECKLIST.md",
+        "EVALS.md",
+        "EXAMPLE.md",
+        "SKILL.md"
+      ]
+    },
+    {
+      "name": "read-write-splitting",
+      "category": "databases",
+      "description": "Split reads and writes carefully. Category: Databases.",
+      "path": "skills/databases/read-write-splitting",
+      "files": [
+        "CHECKLIST.md",
+        "EVALS.md",
+        "EXAMPLE.md",
+        "SKILL.md"
+      ]
+    },
+    {
+      "name": "redis-patterns",
+      "category": "databases",
+      "description": "Use in-memory stores well. Category: Databases.",
+      "path": "skills/databases/redis-patterns",
+      "files": [
+        "CHECKLIST.md",
+        "EVALS.md",
+        "EXAMPLE.md",
+        "SKILL.md"
+      ]
+    },
+    {
+      "name": "replication-basics",
+      "category": "databases",
+      "description": "Replicate for resilience and reads. Category: Databases.",
+      "path": "skills/databases/replication-basics",
+      "files": [
+        "CHECKLIST.md",
+        "EVALS.md",
+        "EXAMPLE.md",
+        "SKILL.md"
+      ]
+    },
+    {
+      "name": "schema-review",
+      "category": "databases",
+      "description": "Review schema changes. Category: Databases.",
+      "path": "skills/databases/schema-review",
+      "files": [
+        "CHECKLIST.md",
+        "EVALS.md",
+        "EXAMPLE.md",
+        "SKILL.md"
+      ]
+    },
+    {
+      "name": "abandoned-cart-recovery",
+      "category": "ecommerce",
+      "description": "Recover lost sales respectfully. Category: E-commerce.",
+      "path": "skills/ecommerce/abandoned-cart-recovery",
+      "files": [
+        "CHECKLIST.md",
+        "EVALS.md",
+        "EXAMPLE.md",
+        "SKILL.md"
+      ]
+    },
+    {
+      "name": "cart-design",
+      "category": "ecommerce",
+      "description": "A cart people finish. Category: E-commerce.",
+      "path": "skills/ecommerce/cart-design",
+      "files": [
+        "CHECKLIST.md",
+        "EVALS.md",
+        "EXAMPLE.md",
+        "SKILL.md"
+      ]
+    },
+    {
+      "name": "catalog-structure",
+      "category": "ecommerce",
+      "description": "Organize products. Category: E-commerce.",
+      "path": "skills/ecommerce/catalog-structure",
+      "files": [
+        "CHECKLIST.md",
+        "EVALS.md",
+        "EXAMPLE.md",
+        "SKILL.md"
+      ]
+    },
+    {
+      "name": "inventory-sync",
+      "category": "ecommerce",
+      "description": "Keep stock accurate. Category: E-commerce.",
+      "path": "skills/ecommerce/inventory-sync",
+      "files": [
+        "CHECKLIST.md",
+        "EVALS.md",
+        "EXAMPLE.md",
+        "SKILL.md"
+      ]
+    },
+    {
+      "name": "marketplace-listing",
+      "category": "ecommerce",
+      "description": "Sell on marketplaces. Category: E-commerce.",
+      "path": "skills/ecommerce/marketplace-listing",
+      "files": [
+        "CHECKLIST.md",
+        "EVALS.md",
+        "EXAMPLE.md",
+        "SKILL.md"
+      ]
+    },
+    {
+      "name": "product-pages",
+      "category": "ecommerce",
+      "description": "Product pages that sell. Category: E-commerce.",
+      "path": "skills/ecommerce/product-pages",
+      "files": [
+        "CHECKLIST.md",
+        "EVALS.md",
+        "EXAMPLE.md",
+        "SKILL.md"
+      ]
+    },
+    {
+      "name": "product-photography",
+      "category": "ecommerce",
+      "description": "Photos that convert. Category: E-commerce.",
+      "path": "skills/ecommerce/product-photography",
+      "files": [
+        "CHECKLIST.md",
+        "EVALS.md",
+        "EXAMPLE.md",
+        "SKILL.md"
+      ]
+    },
+    {
+      "name": "returns-process",
+      "category": "ecommerce",
+      "description": "Easy returns. Category: E-commerce.",
+      "path": "skills/ecommerce/returns-process",
+      "files": [
+        "CHECKLIST.md",
+        "EVALS.md",
+        "EXAMPLE.md",
+        "SKILL.md"
+      ]
+    },
+    {
+      "name": "shipping-rules",
+      "category": "ecommerce",
+      "description": "Clear shipping. Category: E-commerce.",
+      "path": "skills/ecommerce/shipping-rules",
+      "files": [
+        "CHECKLIST.md",
+        "EVALS.md",
+        "EXAMPLE.md",
+        "SKILL.md"
+      ]
+    },
+    {
+      "name": "tax-and-compliance-checklist",
+      "category": "ecommerce",
+      "description": "Check tax and consumer rules. Category: E-commerce.",
+      "path": "skills/ecommerce/tax-and-compliance-checklist",
+      "files": [
+        "CHECKLIST.md",
+        "EVALS.md",
+        "EXAMPLE.md",
+        "SKILL.md"
+      ]
+    },
+    {
+      "name": "bluetooth-basics",
+      "category": "iot",
+      "description": "Reliable Bluetooth Low Energy. Category: Hardware & IoT.",
+      "path": "skills/iot/bluetooth-basics",
+      "files": [
+        "CHECKLIST.md",
+        "EVALS.md",
+        "EXAMPLE.md",
+        "SKILL.md"
+      ]
+    },
+    {
+      "name": "edge-gateways",
+      "category": "iot",
+      "description": "Aggregate at the edge. Category: Hardware & IoT.",
+      "path": "skills/iot/edge-gateways",
+      "files": [
+        "CHECKLIST.md",
+        "EVALS.md",
+        "EXAMPLE.md",
+        "SKILL.md"
+      ]
+    },
+    {
+      "name": "embedded-testing",
+      "category": "iot",
+      "description": "Test firmware. Category: Hardware & IoT.",
+      "path": "skills/iot/embedded-testing",
+      "files": [
+        "CHECKLIST.md",
+        "EVALS.md",
+        "EXAMPLE.md",
+        "SKILL.md"
+      ]
+    },
+    {
+      "name": "firmware-updates",
+      "category": "iot",
+      "description": "Update devices safely. Category: Hardware & IoT.",
+      "path": "skills/iot/firmware-updates",
+      "files": [
+        "CHECKLIST.md",
+        "EVALS.md",
+        "EXAMPLE.md",
+        "SKILL.md"
+      ]
+    },
+    {
+      "name": "iot-device-security",
+      "category": "iot",
+      "description": "Secure connected devices. Category: Hardware & IoT.",
+      "path": "skills/iot/iot-device-security",
+      "files": [
+        "CHECKLIST.md",
+        "EVALS.md",
+        "EXAMPLE.md",
+        "SKILL.md"
+      ]
+    },
+    {
+      "name": "low-power-design",
+      "category": "iot",
+      "description": "Make batteries last. Category: Hardware & IoT.",
+      "path": "skills/iot/low-power-design",
+      "files": [
+        "CHECKLIST.md",
+        "EVALS.md",
+        "EXAMPLE.md",
+        "SKILL.md"
+      ]
+    },
+    {
+      "name": "mqtt-basics",
+      "category": "iot",
+      "description": "Messaging for devices. Category: Hardware & IoT.",
+      "path": "skills/iot/mqtt-basics",
+      "files": [
+        "CHECKLIST.md",
+        "EVALS.md",
+        "EXAMPLE.md",
+        "SKILL.md"
+      ]
+    },
+    {
+      "name": "sensor-calibration",
+      "category": "iot",
+      "description": "Trust your measurements. Category: Hardware & IoT.",
+      "path": "skills/iot/sensor-calibration",
+      "files": [
+        "CHECKLIST.md",
+        "EVALS.md",
+        "EXAMPLE.md",
+        "SKILL.md"
+      ]
+    },
+    {
+      "name": "audio-mixing-basics",
+      "category": "media",
+      "description": "Clean, balanced audio. Category: Video, audio & creative.",
+      "path": "skills/media/audio-mixing-basics",
+      "files": [
+        "CHECKLIST.md",
+        "EVALS.md",
+        "EXAMPLE.md",
+        "SKILL.md"
+      ]
+    },
+    {
+      "name": "color-grading-basics",
+      "category": "media",
+      "description": "Consistent color. Category: Video, audio & creative.",
+      "path": "skills/media/color-grading-basics",
+      "files": [
+        "CHECKLIST.md",
+        "EVALS.md",
+        "EXAMPLE.md",
+        "SKILL.md"
+      ]
+    },
+    {
+      "name": "content-calendar",
+      "category": "media",
+      "description": "Plan creative output. Category: Video, audio & creative.",
+      "path": "skills/media/content-calendar",
+      "files": [
+        "CHECKLIST.md",
+        "EVALS.md",
+        "EXAMPLE.md",
+        "SKILL.md"
+      ]
+    },
+    {
+      "name": "podcast-production",
+      "category": "media",
+      "description": "Produce a podcast. Category: Video, audio & creative.",
+      "path": "skills/media/podcast-production",
+      "files": [
+        "CHECKLIST.md",
+        "EVALS.md",
+        "EXAMPLE.md",
+        "SKILL.md"
+      ]
+    },
+    {
+      "name": "social-video-formats",
+      "category": "media",
+      "description": "Right format per platform. Category: Video, audio & creative.",
+      "path": "skills/media/social-video-formats",
+      "files": [
+        "CHECKLIST.md",
+        "EVALS.md",
+        "EXAMPLE.md",
+        "SKILL.md"
+      ]
+    },
+    {
+      "name": "streaming-setup",
+      "category": "media",
+      "description": "Reliable live streams. Category: Video, audio & creative.",
+      "path": "skills/media/streaming-setup",
+      "files": [
+        "CHECKLIST.md",
+        "EVALS.md",
+        "EXAMPLE.md",
+        "SKILL.md"
+      ]
+    },
+    {
+      "name": "subtitles-workflow",
+      "category": "media",
+      "description": "Subtitles that read well. Category: Video, audio & creative.",
+      "path": "skills/media/subtitles-workflow",
+      "files": [
+        "CHECKLIST.md",
+        "EVALS.md",
+        "EXAMPLE.md",
+        "SKILL.md"
+      ]
+    },
+    {
+      "name": "video-editing-workflow",
+      "category": "media",
+      "description": "Edit efficiently. Category: Video, audio & creative.",
+      "path": "skills/media/video-editing-workflow",
+      "files": [
+        "CHECKLIST.md",
+        "EVALS.md",
+        "EXAMPLE.md",
+        "SKILL.md"
+      ]
+    },
+    {
+      "name": "dataset-versioning",
+      "category": "ml-engineering",
+      "description": "Version your data. Category: Machine learning engineering.",
+      "path": "skills/ml-engineering/dataset-versioning",
+      "files": [
+        "CHECKLIST.md",
+        "EVALS.md",
+        "EXAMPLE.md",
+        "SKILL.md"
+      ]
+    },
+    {
+      "name": "embeddings-basics",
+      "category": "ml-engineering",
+      "description": "Use embeddings well. Category: Machine learning engineering.",
+      "path": "skills/ml-engineering/embeddings-basics",
+      "files": [
+        "CHECKLIST.md",
+        "EVALS.md",
+        "EXAMPLE.md",
+        "SKILL.md"
+      ]
+    },
+    {
+      "name": "experiment-tracking",
+      "category": "ml-engineering",
+      "description": "Track experiments. Category: Machine learning engineering.",
+      "path": "skills/ml-engineering/experiment-tracking",
+      "files": [
+        "CHECKLIST.md",
+        "EVALS.md",
+        "EXAMPLE.md",
+        "SKILL.md"
+      ]
+    },
+    {
+      "name": "fine-tuning-basics",
+      "category": "ml-engineering",
+      "description": "Fine-tune sensibly. Category: Machine learning engineering.",
+      "path": "skills/ml-engineering/fine-tuning-basics",
+      "files": [
+        "CHECKLIST.md",
+        "EVALS.md",
+        "EXAMPLE.md",
+        "SKILL.md"
+      ]
+    },
+    {
+      "name": "inference-serving",
+      "category": "ml-engineering",
+      "description": "Serve models reliably. Category: Machine learning engineering.",
+      "path": "skills/ml-engineering/inference-serving",
+      "files": [
+        "CHECKLIST.md",
+        "EVALS.md",
+        "EXAMPLE.md",
+        "SKILL.md"
+      ]
+    },
+    {
+      "name": "ml-pipelines",
+      "category": "ml-engineering",
+      "description": "Automate training and deployment. Category: Machine learning engineering.",
+      "path": "skills/ml-engineering/ml-pipelines",
+      "files": [
+        "CHECKLIST.md",
+        "EVALS.md",
+        "EXAMPLE.md",
+        "SKILL.md"
+      ]
+    },
+    {
+      "name": "model-evaluation",
+      "category": "ml-engineering",
+      "description": "Evaluate honestly. Category: Machine learning engineering.",
+      "path": "skills/ml-engineering/model-evaluation",
+      "files": [
+        "CHECKLIST.md",
+        "EVALS.md",
+        "EXAMPLE.md",
+        "SKILL.md"
+      ]
+    },
+    {
+      "name": "prompt-injection-defense",
+      "category": "ml-engineering",
+      "description": "Defend language model apps. Category: Machine learning engineering.",
+      "path": "skills/ml-engineering/prompt-injection-defense",
+      "files": [
+        "CHECKLIST.md",
+        "EVALS.md",
+        "EXAMPLE.md",
+        "SKILL.md"
+      ]
+    },
+    {
+      "name": "media-gallery-app",
+      "category": "mobile",
+      "description": "Build a fast image-heavy app. Category: Mobile apps.",
+      "path": "skills/mobile/media-gallery-app",
+      "files": [
+        "CHECKLIST.md",
+        "EVALS.md",
+        "EXAMPLE.md",
+        "SKILL.md"
+      ]
+    },
+    {
+      "name": "permissions-minimal",
+      "category": "mobile",
+      "description": "Minimal permissions. Category: Mobile apps.",
+      "path": "skills/mobile/permissions-minimal",
+      "files": [
+        "CHECKLIST.md",
+        "EVALS.md",
+        "EXAMPLE.md",
+        "SKILL.md"
+      ]
+    },
+    {
+      "name": "play-store-listing",
+      "category": "mobile",
+      "description": "A Google Play listing that converts. Category: Mobile apps.",
+      "path": "skills/mobile/play-store-listing",
+      "files": [
+        "CHECKLIST.md",
+        "EVALS.md",
+        "EXAMPLE.md",
+        "SKILL.md"
+      ]
+    },
+    {
+      "name": "store-screenshots",
+      "category": "mobile",
+      "description": "Store screenshots that sell. Category: Mobile apps.",
+      "path": "skills/mobile/store-screenshots",
+      "files": [
+        "CHECKLIST.md",
+        "EVALS.md",
+        "EXAMPLE.md",
+        "SKILL.md"
+      ]
+    },
+    {
+      "name": "backlink-basics",
+      "category": "seo",
+      "description": "Earn links honestly. Category: Search optimization.",
+      "path": "skills/seo/backlink-basics",
+      "files": [
+        "CHECKLIST.md",
+        "EVALS.md",
+        "EXAMPLE.md",
+        "SKILL.md"
+      ]
+    },
+    {
+      "name": "content-clusters",
+      "category": "seo",
+      "description": "Organize topics for authority. Category: Search optimization.",
+      "path": "skills/seo/content-clusters",
+      "files": [
+        "CHECKLIST.md",
+        "EVALS.md",
+        "EXAMPLE.md",
+        "SKILL.md"
+      ]
+    },
+    {
+      "name": "core-web-vitals",
+      "category": "seo",
+      "description": "Meet the page experience metrics. Category: Search optimization.",
+      "path": "skills/seo/core-web-vitals",
+      "files": [
+        "CHECKLIST.md",
+        "EVALS.md",
+        "EXAMPLE.md",
+        "SKILL.md"
+      ]
+    },
+    {
+      "name": "ecommerce-seo",
+      "category": "seo",
+      "description": "Optimize shop pages. Category: Search optimization.",
+      "path": "skills/seo/ecommerce-seo",
+      "files": [
+        "CHECKLIST.md",
+        "EVALS.md",
+        "EXAMPLE.md",
+        "SKILL.md"
+      ]
+    },
+    {
+      "name": "internal-linking",
+      "category": "seo",
+      "description": "Connect your pages. Category: Search optimization.",
+      "path": "skills/seo/internal-linking",
+      "files": [
+        "CHECKLIST.md",
+        "EVALS.md",
+        "EXAMPLE.md",
+        "SKILL.md"
+      ]
+    },
+    {
+      "name": "keyword-research",
+      "category": "seo",
+      "description": "Find what people actually search. Category: Search optimization.",
+      "path": "skills/seo/keyword-research",
+      "files": [
+        "CHECKLIST.md",
+        "EVALS.md",
+        "EXAMPLE.md",
+        "SKILL.md"
+      ]
+    },
+    {
+      "name": "local-seo",
+      "category": "seo",
+      "description": "Be found nearby. Category: Search optimization.",
+      "path": "skills/seo/local-seo",
+      "files": [
+        "CHECKLIST.md",
+        "EVALS.md",
+        "EXAMPLE.md",
+        "SKILL.md"
+      ]
+    },
+    {
+      "name": "on-page-seo",
+      "category": "seo",
+      "description": "Optimize each page. Category: Search optimization.",
+      "path": "skills/seo/on-page-seo",
+      "files": [
+        "CHECKLIST.md",
+        "EVALS.md",
+        "EXAMPLE.md",
+        "SKILL.md"
+      ]
+    },
+    {
+      "name": "seo-analytics",
+      "category": "seo",
+      "description": "Measure search results. Category: Search optimization.",
+      "path": "skills/seo/seo-analytics",
+      "files": [
+        "CHECKLIST.md",
+        "EVALS.md",
+        "EXAMPLE.md",
+        "SKILL.md"
+      ]
+    },
+    {
+      "name": "technical-seo-audit",
+      "category": "seo",
+      "description": "Fix crawling and indexing problems. Category: Search optimization.",
+      "path": "skills/seo/technical-seo-audit",
+      "files": [
+        "CHECKLIST.md",
+        "EVALS.md",
+        "EXAMPLE.md",
+        "SKILL.md"
+      ]
+    },
+    {
+      "name": "customer-discovery-calls",
+      "category": "startups",
+      "description": "Learn before you build. Category: Startups & business.",
+      "path": "skills/startups/customer-discovery-calls",
+      "files": [
+        "CHECKLIST.md",
+        "EVALS.md",
+        "EXAMPLE.md",
+        "SKILL.md"
+      ]
+    },
+    {
+      "name": "first-hires",
+      "category": "startups",
+      "description": "Hire the first people well. Category: Startups & business.",
+      "path": "skills/startups/first-hires",
+      "files": [
+        "CHECKLIST.md",
+        "EVALS.md",
+        "EXAMPLE.md",
+        "SKILL.md"
+      ]
+    },
+    {
+      "name": "investor-updates",
+      "category": "startups",
+      "description": "Keep backers informed. Category: Startups & business.",
+      "path": "skills/startups/investor-updates",
+      "files": [
+        "CHECKLIST.md",
+        "EVALS.md",
+        "EXAMPLE.md",
+        "SKILL.md"
+      ]
+    },
+    {
+      "name": "okrs",
+      "category": "startups",
+      "description": "Set goals that steer. Category: Startups & business.",
+      "path": "skills/startups/okrs",
+      "files": [
+        "CHECKLIST.md",
+        "EVALS.md",
+        "EXAMPLE.md",
+        "SKILL.md"
+      ]
+    },
+    {
+      "name": "pricing-experiments",
+      "category": "startups",
+      "description": "Test prices safely. Category: Startups & business.",
+      "path": "skills/startups/pricing-experiments",
+      "files": [
+        "CHECKLIST.md",
+        "EVALS.md",
+        "EXAMPLE.md",
+        "SKILL.md"
+      ]
+    },
+    {
+      "name": "runway-planning",
+      "category": "startups",
+      "description": "Plan cash. Category: Startups & business.",
+      "path": "skills/startups/runway-planning",
+      "files": [
+        "CHECKLIST.md",
+        "EVALS.md",
+        "EXAMPLE.md",
+        "SKILL.md"
+      ]
+    },
+    {
+      "name": "sales-demos",
+      "category": "startups",
+      "description": "Demos that close. Category: Startups & business.",
+      "path": "skills/startups/sales-demos",
+      "files": [
+        "CHECKLIST.md",
+        "EVALS.md",
+        "EXAMPLE.md",
+        "SKILL.md"
+      ]
+    },
+    {
+      "name": "unit-economics",
+      "category": "startups",
+      "description": "Know whether each sale makes money. Category: Startups & business.",
+      "path": "skills/startups/unit-economics",
+      "files": [
+        "CHECKLIST.md",
+        "EVALS.md",
+        "EXAMPLE.md",
+        "SKILL.md"
+      ]
+    },
+    {
+      "name": "blog-strategy",
+      "category": "web",
+      "description": "A blog that earns traffic. Category: Websites.",
+      "path": "skills/web/blog-strategy",
+      "files": [
+        "CHECKLIST.md",
+        "EVALS.md",
+        "EXAMPLE.md",
+        "SKILL.md"
+      ]
+    },
+    {
+      "name": "seo-basics",
+      "category": "web",
+      "description": "Search engine basics. Category: Websites.",
+      "path": "skills/web/seo-basics",
+      "files": [
+        "CHECKLIST.md",
+        "EVALS.md",
+        "EXAMPLE.md",
+        "SKILL.md"
+      ]
+    },
+    {
+      "name": "showcase-site",
+      "category": "web",
+      "description": "One-page site that converts. Category: Websites.",
+      "path": "skills/web/showcase-site",
+      "files": [
+        "CHECKLIST.md",
+        "EVALS.md",
+        "EXAMPLE.md",
+        "SKILL.md"
+      ]
+    }
+  ]
+}
