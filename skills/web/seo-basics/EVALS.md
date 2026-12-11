@@ -14,7 +14,7 @@ Run each scenario twice, with and without the skill. The skill passes when the o
 **Prompt:** “Here is the current state: URL /p?id=48. Improve it.”
 
 **Pass when:**
-- The result moves toward: URL /guides/4k-wallpapers
+- The result moves toward: URL /guides/monthly-budget
 - Title and description present
 - Images have alt text
 - Sitemap exists

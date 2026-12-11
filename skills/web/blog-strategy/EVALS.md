@@ -14,7 +14,7 @@ Run each scenario twice, with and without the skill. The skill passes when the o
 **Prompt:** “Here is the current state: “Company news”. Improve it.”
 
 **Pass when:**
-- The result moves toward: “How to design a free logo on a phone”
+- The result moves toward: “How to build a monthly budget in 10 minutes”
 - Useful without reading the rest
 - Clear subheadings
 - Closing call to action

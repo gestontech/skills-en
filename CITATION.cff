@@ -1,0 +1,8 @@
+cff-version: 1.2.0
+message: If you use these skills, please cite them.
+title: skills-en
+type: software
+authors:
+  - name: gestontech
+repository-code: https://github.com/gestontech/skills-en
+license: MIT

@@ -4,4 +4,4 @@
 “Our product”
 
 ## ✅ Do
-“5 free 4K wallpapers every day”
+“5 free templates every week”

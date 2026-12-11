@@ -1,121 +1,194 @@
-# skills-en
+<div align="center">
 
-**721 agent skills for coding agents (Claude Code, Codex, Cursor, Copilot, Gemini CLI): 15 workflows and 706 reference skills for sites, apps, bots, security, payments and launches. Every skill ships with a checklist, an example and evals.**
+<img src="assets/hero.svg" alt="skills-en: 821 skills for AI coding agents" width="100%">
 
-![license](https://img.shields.io/badge/license-MIT-green) ![skills](https://img.shields.io/badge/skills-721-blue) ![evals](https://img.shields.io/badge/evals-included-purple)
+<img src="assets/marquee.svg" alt="Skill categories" width="100%">
 
-Coding agents are fast, but not always aimed at what you wanted. These skills are small, readable and composable. Adapt them, chain them, make them yours. They work with any model.
+![license](https://img.shields.io/badge/license-MIT-2ea44f?style=for-the-badge) ![skills](https://img.shields.io/badge/skills-821-dc2626?style=for-the-badge) ![languages](https://img.shields.io/badge/languages-40%2B-7c3aed?style=for-the-badge) ![evals](https://img.shields.io/badge/evals-every%20skill-f59e0b?style=for-the-badge)
 
-## What makes this repository different
+![stars](https://img.shields.io/github/stars/gestontech/skills-en?style=flat-square&logo=github&color=dc2626) ![forks](https://img.shields.io/github/forks/gestontech/skills-en?style=flat-square&logo=github) ![last commit](https://img.shields.io/github/last-commit/gestontech/skills-en?style=flat-square) ![validate](https://img.shields.io/github/actions/workflow/status/gestontech/skills-en/validate.yml?style=flat-square&label=validate) ![PRs welcome](https://img.shields.io/badge/PRs-welcome-ec4899?style=flat-square)
 
-- **Evals for every skill.** Each skill has an `EVALS.md` with three test scenarios and measurable pass criteria, so you can prove a skill helps.
-- **Domain coverage beyond engineering workflow.** Websites, mobile apps, bots, payments, security, DevOps, internationalization, data and launch playbooks.
-- **Ready-to-use templates.** Spec, steps, handoff, ADR, bug report, PR, privacy policy and launch posts in `templates/`.
-- **Adapters for several tools.** Cursor rules, Copilot instructions and a plain AGENTS.md ship in the repo.
-- **A machine-readable catalog.** `skills.json` lists every skill so tools can load them.
-- **Quality gates.** `scripts/validate.py` checks every skill and runs in CI on each pull request.
-- **A scaffolder.** `python3 scripts/new_skill.py` creates a new skill with all four files.
+**[Quick start](#quick-start)** · **[The path](#the-path)** · **[Categories](#categories)** · **[Languages](#languages)** · **[FAQ](#faq)** · **[Contribute](#contribute)**
 
-## Quick start
+</div>
+
+<br>
+
+<img src="assets/stats.svg" alt="821 skills, 43 categories, 40+ languages, 15 workflows" width="100%">
+
+<a id="quick-start"></a>
+
+## ⚡ Quick start
+
+<img src="assets/terminal.svg" alt="Terminal demo: clone, install, validate" width="100%">
 
 ```bash
 git clone https://github.com/gestontech/skills-en.git
 bash skills-en/scripts/install.sh workflow ./.agents/skills
 ```
 
-No computer? Open any `SKILL.md` in the GitHub app, paste it into your conversation, and write “Apply this skill.”
+Then ask your agent to run **`/which-skill`**. No computer? Open any `SKILL.md` in the GitHub app, paste it into your chat and write “Apply this skill.”
 
-Not sure what to run? Type `/which-skill`.
+<img src="assets/divider.svg" alt="" width="100%">
 
-## The recommended path
+<a id="the-path"></a>
 
-`interview-me` → `write-the-spec` → `split-into-steps` → `build-in-slices` → `two-axis-review` → `launch-on-github`
+## 🛤️ The recommended path
 
-## Why these skills exist
+<img src="assets/workflow.svg" alt="interview-me, write-the-spec, split-into-steps, build-in-slices, two-axis-review, launch-on-github" width="100%">
 
-| Failure | Cause | Skills |
-|---|---|---|
-| “The agent did not do what I wanted” | Misaligned at the start | `interview-me`, `write-the-spec` |
-| “It is too wordy” | No shared vocabulary | `project-glossary`, `explain-simply` |
-| “The code does not work” | No reliable feedback | `simple-tdd`, `diagnose-a-bug` |
-| “It became a ball of mud” | Too much at once | `split-into-steps`, `build-in-slices` |
-| “The conversation got too long” | Lost context | `handoff`, `session-retro` |
-| “Nobody finds my project” | No launch plan | `launch-on-github`, `readme-that-sells` |
+Each step is a skill you can run on its own: [`interview-me`](skills/workflow/interview-me/SKILL.md) → [`write-the-spec`](skills/workflow/write-the-spec/SKILL.md) → [`split-into-steps`](skills/workflow/split-into-steps/SKILL.md) → [`build-in-slices`](skills/workflow/build-in-slices/SKILL.md) → [`two-axis-review`](skills/workflow/two-axis-review/SKILL.md) → [`launch-on-github`](skills/workflow/launch-on-github/SKILL.md).
 
-## Reference
+<img src="assets/divider.svg" alt="" width="100%">
 
-### Workflow skills (15)
+## 🎯 Who is it for
 
-You run these:
+<table>
+<tr>
+<td width="33%" valign="top"><h3>🧑‍💻 Solo builders</h3>Ship faster with an agent that asks the right questions, works in small verified steps and leaves a clean history.</td>
+<td width="33%" valign="top"><h3>👥 Teams</h3>Share one set of standards across people and agents: checklists, examples and evals everyone can read.</td>
+<td width="33%" valign="top"><h3>🧠 Agent authors</h3>Use the catalog, the scaffolder and the validator as a base for your own skills and plugins.</td>
+</tr>
+</table>
 
-- **[which-skill](skills/workflow/which-skill/SKILL.md)**: Router: describe your situation and get the right skill to run. Use when you do not know where to start.
-- **[interview-me](skills/workflow/interview-me/SKILL.md)**: Methodical interview about a project or idea, one question at a time, until everything is clear. Run before writing code.
-- **[write-the-spec](skills/workflow/write-the-spec/SKILL.md)**: Turn a conversation into a one-page project spec (SPEC.md). Use after interview-me.
-- **[split-into-steps](skills/workflow/split-into-steps/SKILL.md)**: Split a spec into small testable steps in the right order. Use before coding.
-- **[build-in-slices](skills/workflow/build-in-slices/SKILL.md)**: Build the project one step at a time with verification at each step. Use with STEPS.md.
-- **[handoff](skills/workflow/handoff/SKILL.md)**: Summarize the conversation into a handoff document so another agent, or you tomorrow, can continue without loss.
-- **[session-retro](skills/workflow/session-retro/SKILL.md)**: End-of-session review: what wasted time and how to prevent it (instructions, tests, tooling).
-- **[explain-simply](skills/workflow/explain-simply/SKILL.md)**: Restate what was just said in plain language with the missing context. Run as soon as a message does not land.
-- **[launch-on-github](skills/workflow/launch-on-github/SKILL.md)**: Prepare and launch a GitHub repository: README, topics, demo, release, launch messages. No bought stars.
+<img src="assets/divider.svg" alt="" width="100%">
 
-The agent can use these on its own:
+## ✨ What makes it different
 
-- **[simple-tdd](skills/workflow/simple-tdd/SKILL.md)**: Test-driven development: write a failing test, make it pass, clean up. Use for any function with a clear rule.
-- **[diagnose-a-bug](skills/workflow/diagnose-a-bug/SKILL.md)**: Looping method for hard bugs: reproduce, minimize, hypothesize, measure, fix, protect with a test.
-- **[two-axis-review](skills/workflow/two-axis-review/SKILL.md)**: Review on two axes: project standards and the original request. Use before approving a change.
-- **[project-glossary](skills/workflow/project-glossary/SKILL.md)**: Build a project glossary (GLOSSARY.md) so the agent and the person use the same words.
-- **[throwaway-prototype](skills/workflow/throwaway-prototype/SKILL.md)**: Build a throwaway prototype to answer a design question (screen or logic) before building for real.
-- **[write-for-agents](skills/workflow/write-for-agents/SKILL.md)**: Write instructions an agent actually follows (AGENTS.md, skills): short, precise, verifiable.
+<table>
+<tr>
+<td width="33%" valign="top"><h3>🧪 Evals for every skill</h3>Three scenarios with measurable pass criteria, so you can test a skill instead of hoping.</td>
+<td width="33%" valign="top"><h3>💬 40+ languages</h3>Focused practices for setup, tests, errors, dependencies, lint, concurrency, performance and security.</td>
+<td width="33%" valign="top"><h3>🧱 Beyond engineering</h3>Websites, mobile, bots, payments, cloud, security, data, product, content and launch playbooks.</td>
+</tr>
+<tr>
+<td valign="top"><h3>📄 Templates</h3>Spec, steps, handoff, ADR, bug report, privacy policy and launch posts, ready to copy.</td>
+<td valign="top"><h3>🔌 Adapters</h3>Cursor rules, Copilot instructions and a plain AGENTS.md, plus a machine-readable <code>skills.json</code>.</td>
+<td valign="top"><h3>✅ Quality gates</h3>A validator checks every skill and runs in CI on each pull request.</td>
+</tr>
+</table>
 
-### Reference skills (706)
+<img src="assets/divider.svg" alt="" width="100%">
 
-Each has `SKILL.md`, `CHECKLIST.md`, `EXAMPLE.md` and `EVALS.md`.
+<a id="categories"></a>
 
-- **Design & UI**: [15 skills](skills/design/README.md)
-- **Websites**: [13 skills](skills/web/README.md)
-- **Mobile apps**: [14 skills](skills/mobile/README.md)
-- **Bots & messaging**: [13 skills](skills/bots/README.md)
-- **AI agents & prompting**: [15 skills](skills/agents/README.md)
-- **Code quality**: [15 skills](skills/code/README.md)
-- **Security**: [15 skills](skills/security/README.md)
-- **Product & business**: [14 skills](skills/product/README.md)
-- **Content & marketing**: [14 skills](skills/content/README.md)
-- **GitHub & community**: [15 skills](skills/github/README.md)
-- **DevOps & deployment**: [8 skills](skills/devops/README.md)
-- **Payments & billing**: [4 skills](skills/payments/README.md)
-- **Internationalization**: [3 skills](skills/i18n/README.md)
-- **Data & analytics**: [5 skills](skills/data/README.md)
-- **Testing**: [10 skills](skills/testing/README.md)
-- **Frontend engineering**: [13 skills](skills/frontend/README.md)
-- **Backend engineering**: [10 skills](skills/backend/README.md)
-- **Git & collaboration**: [8 skills](skills/git/README.md)
-- **Performance**: [8 skills](skills/performance/README.md)
-- **Learning & collaboration**: [10 skills](skills/career/README.md)
-- **Productivity**: [8 skills](skills/productivity/README.md)
-- **Building AI applications**: [10 skills](skills/ai-apps/README.md)
-- **Research & analysis**: [8 skills](skills/research/README.md)
-- **Legal & compliance basics**: [8 skills](skills/legal/README.md)
-- **Game development**: [8 skills](skills/games/README.md)
-- **Cloud & infrastructure**: [20 skills](skills/cloud/README.md)
-- **Cybersecurity**: [20 skills](skills/cybersecurity/README.md)
-- **Data engineering**: [20 skills](skills/data-engineering/README.md)
-- **Design systems**: [18 skills](skills/design-systems/README.md)
-- **Advanced mobile**: [20 skills](skills/mobile-advanced/README.md)
-- **Language-specific practices**: [344 skills](skills/languages/README.md)
+## 🗂️ Categories
 
-## Repository map
+<table>
+<tr><td width="33%" valign="top"><h3>🔁 Workflow skills</h3><p>Chainable workflows: interview, spec, build, review, launch</p><b>15 skills</b> · <a href="skills/workflow/README.md">Browse →</a></td><td width="33%" valign="top"><h3>🎨 Design & UI</h3><p>Interfaces that look professional, not generated</p><b>15 skills</b> · <a href="skills/design/README.md">Browse →</a></td><td width="33%" valign="top"><h3>🌐 Websites</h3><p>Sites that load fast, rank and convert</p><b>13 skills</b> · <a href="skills/web/README.md">Browse →</a></td></tr>
+<tr><td width="33%" valign="top"><h3>📱 Mobile apps</h3><p>Apps people install, keep and recommend</p><b>14 skills</b> · <a href="skills/mobile/README.md">Browse →</a></td><td width="33%" valign="top"><h3>🤖 Bots & messaging</h3><p>WhatsApp, Telegram and Discord bots that behave</p><b>13 skills</b> · <a href="skills/bots/README.md">Browse →</a></td><td width="33%" valign="top"><h3>🧭 AI agents & prompting</h3><p>Prompting and steering coding agents</p><b>15 skills</b> · <a href="skills/agents/README.md">Browse →</a></td></tr>
+<tr><td width="33%" valign="top"><h3>🧱 Code quality</h3><p>Readable, testable, maintainable code</p><b>15 skills</b> · <a href="skills/code/README.md">Browse →</a></td><td width="33%" valign="top"><h3>🔒 Security</h3><p>Close the classic vulnerabilities</p><b>15 skills</b> · <a href="skills/security/README.md">Browse →</a></td><td width="33%" valign="top"><h3>🚀 Product & business</h3><p>Validate, price and grow a product</p><b>14 skills</b> · <a href="skills/product/README.md">Browse →</a></td></tr>
+<tr><td width="33%" valign="top"><h3>✍️ Content & marketing</h3><p>Titles, copy and posts that get read</p><b>14 skills</b> · <a href="skills/content/README.md">Browse →</a></td><td width="33%" valign="top"><h3>🐙 GitHub & community</h3><p>READMEs, releases and community growth</p><b>15 skills</b> · <a href="skills/github/README.md">Browse →</a></td><td width="33%" valign="top"><h3>⚙️ DevOps & deployment</h3><p>Deploy, monitor and roll back safely</p><b>8 skills</b> · <a href="skills/devops/README.md">Browse →</a></td></tr>
+<tr><td width="33%" valign="top"><h3>💳 Payments & billing</h3><p>Checkout, webhooks and subscriptions</p><b>4 skills</b> · <a href="skills/payments/README.md">Browse →</a></td><td width="33%" valign="top"><h3>🌍 Internationalization</h3><p>Many languages, locales and scripts</p><b>3 skills</b> · <a href="skills/i18n/README.md">Browse →</a></td><td width="33%" valign="top"><h3>📊 Data & analytics</h3><p>Clean data, clear dashboards</p><b>5 skills</b> · <a href="skills/data/README.md">Browse →</a></td></tr>
+<tr><td width="33%" valign="top"><h3>🧪 Testing</h3><p>Tests you can trust</p><b>10 skills</b> · <a href="skills/testing/README.md">Browse →</a></td><td width="33%" valign="top"><h3>🖥️ Frontend engineering</h3><p>Components, state and speed in the browser</p><b>13 skills</b> · <a href="skills/frontend/README.md">Browse →</a></td><td width="33%" valign="top"><h3>🗄️ Backend engineering</h3><p>Jobs, queues, APIs and reliability</p><b>10 skills</b> · <a href="skills/backend/README.md">Browse →</a></td></tr>
+<tr><td width="33%" valign="top"><h3>🌿 Git & collaboration</h3><p>Branches, commits and merges without drama</p><b>8 skills</b> · <a href="skills/git/README.md">Browse →</a></td><td width="33%" valign="top"><h3>⚡ Performance</h3><p>Measure first, then make it fast</p><b>8 skills</b> · <a href="skills/performance/README.md">Browse →</a></td><td width="33%" valign="top"><h3>🎓 Learning & collaboration</h3><p>Learn, review, estimate and mentor</p><b>10 skills</b> · <a href="skills/career/README.md">Browse →</a></td></tr>
+<tr><td width="33%" valign="top"><h3>⏱️ Productivity</h3><p>Plan, focus and decide</p><b>8 skills</b> · <a href="skills/productivity/README.md">Browse →</a></td><td width="33%" valign="top"><h3>🧠 Building AI applications</h3><p>RAG, evals, tools and guardrails</p><b>10 skills</b> · <a href="skills/ai-apps/README.md">Browse →</a></td><td width="33%" valign="top"><h3>🔎 Research & analysis</h3><p>Verify, compare and summarize</p><b>8 skills</b> · <a href="skills/research/README.md">Browse →</a></td></tr>
+<tr><td width="33%" valign="top"><h3>⚖️ Legal & compliance basics</h3><p>Practical compliance checklists</p><b>8 skills</b> · <a href="skills/legal/README.md">Browse →</a></td><td width="33%" valign="top"><h3>🎮 Game development</h3><p>Game loops, feel and balance</p><b>8 skills</b> · <a href="skills/games/README.md">Browse →</a></td><td width="33%" valign="top"><h3>☁️ Cloud & infrastructure</h3><p>Resilient cloud infrastructure</p><b>20 skills</b> · <a href="skills/cloud/README.md">Browse →</a></td></tr>
+<tr><td width="33%" valign="top"><h3>🛡️ Cybersecurity</h3><p>Threat modeling to incident response</p><b>20 skills</b> · <a href="skills/cybersecurity/README.md">Browse →</a></td><td width="33%" valign="top"><h3>🧬 Data engineering</h3><p>Pipelines, quality and models in production</p><b>20 skills</b> · <a href="skills/data-engineering/README.md">Browse →</a></td><td width="33%" valign="top"><h3>🧩 Design systems</h3><p>Tokens, components and governance</p><b>18 skills</b> · <a href="skills/design-systems/README.md">Browse →</a></td></tr>
+<tr><td width="33%" valign="top"><h3>📲 Advanced mobile</h3><p>Offline sync, battery and store releases</p><b>20 skills</b> · <a href="skills/mobile-advanced/README.md">Browse →</a></td><td width="33%" valign="top"><h3>♿ Accessibility</h3><p>Interfaces everyone can use</p><b>10 skills</b> · <a href="skills/accessibility/README.md">Browse →</a></td><td width="33%" valign="top"><h3>📈 Search optimization</h3><p>Be found, rank and measure it</p><b>10 skills</b> · <a href="skills/seo/README.md">Browse →</a></td></tr>
+<tr><td width="33%" valign="top"><h3>🛒 E-commerce</h3><p>Product pages, carts, shipping and returns</p><b>10 skills</b> · <a href="skills/ecommerce/README.md">Browse →</a></td><td width="33%" valign="top"><h3>🗃️ Databases</h3><p>Pools, replicas, partitions and migrations</p><b>10 skills</b> · <a href="skills/databases/README.md">Browse →</a></td><td width="33%" valign="top"><h3>🔌 API design</h3><p>Clear resources, errors and contracts</p><b>10 skills</b> · <a href="skills/api-design/README.md">Browse →</a></td></tr>
+<tr><td width="33%" valign="top"><h3>🏗️ Software architecture</h3><p>Modules, events and decisions that last</p><b>10 skills</b> · <a href="skills/architecture/README.md">Browse →</a></td><td width="33%" valign="top"><h3>🤝 Customer success</h3><p>Onboard, support and retain</p><b>8 skills</b> · <a href="skills/customer-success/README.md">Browse →</a></td><td width="33%" valign="top"><h3>💼 Startups & business</h3><p>Unit economics, hiring and discovery</p><b>8 skills</b> · <a href="skills/startups/README.md">Browse →</a></td></tr>
+<tr><td width="33%" valign="top"><h3>📡 Hardware & IoT</h3><p>Secure, low-power connected devices</p><b>8 skills</b> · <a href="skills/iot/README.md">Browse →</a></td><td width="33%" valign="top"><h3>🎬 Video, audio & creative</h3><p>Video, audio and creative workflows</p><b>8 skills</b> · <a href="skills/media/README.md">Browse →</a></td><td width="33%" valign="top"><h3>🧮 Machine learning engineering</h3><p>Datasets, evaluation and serving models</p><b>8 skills</b> · <a href="skills/ml-engineering/README.md">Browse →</a></td></tr>
+<tr><td width="33%" valign="top"><h3>💬 Language-specific practices</h3><p>Best practices for 40+ programming languages</p><b>344 skills</b> · <a href="skills/languages/README.md">Browse →</a></td><td></td><td></td></tr>
+</table>
 
-| Path | Content |
-|---|---|
-| `skills/` | All skills, grouped by category |
-| `templates/` | Reusable documents |
-| `adapters/` | Setup files for other tools |
-| `docs/` | Guides: philosophy, writing skills, evals, FAQ, roadmap |
-| `scripts/` | Validate, scaffold, install, build catalog |
-| `skills.json` | Machine-readable catalog |
+<a id="languages"></a>
 
-## Contributing and license
+<details>
+<summary><b>💬 Languages covered</b></summary>
 
-See [CONTRIBUTING.md](CONTRIBUTING.md) and [SECURITY.md](SECURITY.md). MIT licensed, see [LICENSE](LICENSE).
+<br>
 
-⭐ If this repository helps you, leave a star.
+Python, JavaScript, TypeScript, Go, Java, Rust, C#, PHP, Ruby, Swift, Kotlin, C++, C, Dart, Elixir, Bash, SQL, R, Scala, Haskell, Lua, Zig, Julia, Terraform, Solidity, PowerShell, Perl, Clojure, Objective-C, MATLAB, F#, OCaml, Groovy, Fortran, COBOL, Assembly, Erlang, Nim, Ada, Common Lisp and more. Browse them in [`skills/languages`](skills/languages/README.md).
+
+</details>
+
+<img src="assets/divider.svg" alt="" width="100%">
+
+## 🧩 Anatomy of a skill
+
+<img src="assets/anatomy.svg" alt="Every skill has SKILL.md, CHECKLIST.md, EXAMPLE.md and EVALS.md" width="100%">
+
+```text
+skills/security/sql-injection/
+├── SKILL.md      rules, in under 60 lines
+├── CHECKLIST.md  what to tick before you call it done
+├── EXAMPLE.md    a bad and a good example side by side
+└── EVALS.md      three scenarios with pass criteria
+```
+
+<img src="assets/divider.svg" alt="" width="100%">
+
+<a id="faq"></a>
+
+## ❓ FAQ
+
+<details>
+<summary><b>Which tools work with these skills?</b></summary>
+
+<br>
+
+Any agent that reads `SKILL.md` files or custom instructions: Claude Code, Codex, Cursor, Copilot, Gemini CLI and others. See [`adapters/`](adapters/README.md).
+
+</details>
+
+<details>
+<summary><b>Do I need a computer?</b></summary>
+
+<br>
+
+No. Open a `SKILL.md` in the GitHub app, paste it into any chat and ask the agent to apply it.
+
+</details>
+
+<details>
+<summary><b>How do I know a skill actually helps?</b></summary>
+
+<br>
+
+Run the scenarios in its `EVALS.md` with and without the skill, then compare against the pass criteria. See [`docs/evals.md`](docs/evals.md). Results are not published yet, and contributions of measured results are welcome.
+
+</details>
+
+<details>
+<summary><b>How do I add a skill?</b></summary>
+
+<br>
+
+Run `python3 scripts/new_skill.py <category> <name> "<description>"`, fill the four files, then run `python3 scripts/validate.py`. Details in [CONTRIBUTING.md](CONTRIBUTING.md).
+
+</details>
+
+<img src="assets/divider.svg" alt="" width="100%">
+
+## 🗺️ Roadmap
+
+- [x] Workflows, reference skills, templates and adapters
+- [x] Validator, scaffolder and CI
+- [ ] Publish measured eval results for the workflow skills
+- [ ] Add translations
+- [ ] Install through plugin marketplaces
+
+## 📈 Star history
+
+<a href="https://star-history.com/#gestontech/skills-en&Date"><img src="https://api.star-history.com/svg?repos=gestontech/skills-en&type=Date" alt="Star history" width="100%"></a>
+
+<a id="contribute"></a>
+
+## 🤝 Contribute
+
+New skills and fixes are welcome. Read [CONTRIBUTING.md](CONTRIBUTING.md), keep each pull request to one skill, and make sure `python3 scripts/validate.py` passes.
+
+## 🙏 Credits
+
+Workflow ideas such as interviewing first, test-driven loops and handoffs build on well-known practices, including the MIT-licensed [mattpocock/skills](https://github.com/mattpocock/skills). All text here is original.
+
+## 📜 License
+
+MIT. See [LICENSE](LICENSE).
+
+<div align="center">
+
+<a href="https://github.com/gestontech/skills-en"><img src="assets/footer.svg" alt="Star on GitHub" width="100%"></a>
+
+</div>

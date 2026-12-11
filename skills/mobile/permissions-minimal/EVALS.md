@@ -11,7 +11,7 @@ Run each scenario twice, with and without the skill. The skill passes when the o
 - No unneeded request
 
 ## Scenario 2: repair
-**Prompt:** “Here is the current state: Contacts access for a wallpaper app. Improve it.”
+**Prompt:** “Here is the current state: Contacts access for a calculator app. Improve it.”
 
 **Pass when:**
 - The result moves toward: No permissions at all

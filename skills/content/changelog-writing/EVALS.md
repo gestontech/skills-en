@@ -14,7 +14,7 @@ Run each scenario twice, with and without the skill. The skill passes when the o
 **Prompt:** “Here is the current state: “Misc fixes”. Improve it.”
 
 **Pass when:**
-- The result moves toward: “Fixed: wallpapers no longer blur on tablets”
+- The result moves toward: “Fixed: images no longer blur on tablets”
 - Entries are user-facing
 - Versions dated
 - Breaking changes flagged

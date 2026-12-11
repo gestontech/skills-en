@@ -14,7 +14,7 @@ Run each scenario twice, with and without the skill. The skill passes when the o
 **Prompt:** “Here is the current state: Headline “Welcome”. Improve it.”
 
 **Pass when:**
-- The result moves toward: “Turnkey YouTube channels, delivered in 48 hours”
+- The result moves toward: “Bookkeeping for freelancers, set up in 48 hours”
 - Action button visible without scrolling
 - Loads under 2 seconds
 - Readable on a small screen

@@ -14,7 +14,7 @@ Run each scenario twice, with and without the skill. The skill passes when the o
 **Prompt:** “Here is the current state: Raw screenshot. Improve it.”
 
 **Pass when:**
-- The result moves toward: Screenshot with the caption “4K wallpapers in one tap”
+- The result moves toward: Screenshot with the caption “Track every expense in one tap”
 - Eight consistent screenshots
 - Readable text
 - Strong first image

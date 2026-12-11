@@ -14,7 +14,7 @@ Run each scenario twice, with and without the skill. The skill passes when the o
 **Prompt:** “Here is the current state: “Our product”. Improve it.”
 
 **Pass when:**
-- The result moves toward: “5 free 4K wallpapers every day”
+- The result moves toward: “5 free templates every week”
 - Benefit is clear
 - No lie
 - Readable at a glance

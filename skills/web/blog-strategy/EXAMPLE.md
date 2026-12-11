@@ -4,4 +4,4 @@
 “Company news”
 
 ## ✅ Do
-“How to design a free logo on a phone”
+“How to build a monthly budget in 10 minutes”

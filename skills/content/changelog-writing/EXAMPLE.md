@@ -4,4 +4,4 @@
 “Misc fixes”
 
 ## ✅ Do
-“Fixed: wallpapers no longer blur on tablets”
+“Fixed: images no longer blur on tablets”

@@ -14,7 +14,7 @@ Run each scenario twice, with and without the skill. The skill passes when the o
 **Prompt:** “Here is the current state: “Best app ever”. Improve it.”
 
 **Pass when:**
-- The result moves toward: “Free 4K wallpapers, no ads”
+- The result moves toward: “Free budget tracker, no ads”
 - Sharp screenshots
 - Clear description
 - Privacy policy online

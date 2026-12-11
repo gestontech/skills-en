@@ -11,7 +11,7 @@
 | [`app-icon`](app-icon/SKILL.md) | A recognizable icon |
 | [`store-screenshots`](store-screenshots/SKILL.md) | Store screenshots that sell |
 | [`app-updates`](app-updates/SKILL.md) | Updates without breakage |
-| [`wallpaper-4k-app`](wallpaper-4k-app/SKILL.md) | A polished 4K wallpaper app |
+| [`media-gallery-app`](media-gallery-app/SKILL.md) | Build a fast image-heavy app |
 | [`deep-links`](deep-links/SKILL.md) | Links that open the right screen |
 | [`app-store-optimization`](app-store-optimization/SKILL.md) | Be found in the stores |
 | [`crash-reporting`](crash-reporting/SKILL.md) | Know when the app breaks |

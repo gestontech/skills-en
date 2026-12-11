@@ -4,4 +4,4 @@
 Raw screenshot
 
 ## ✅ Do
-Screenshot with the caption “4K wallpapers in one tap”
+Screenshot with the caption “Track every expense in one tap”

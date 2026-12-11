@@ -4,4 +4,4 @@
 “Best app ever”
 
 ## ✅ Do
-“Free 4K wallpapers, no ads”
+“Free budget tracker, no ads”
