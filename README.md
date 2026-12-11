@@ -179,10 +179,6 @@ Run `python3 scripts/new_skill.py <category> <name> "<description>"`, fill the f
 
 New skills and fixes are welcome. Read [CONTRIBUTING.md](CONTRIBUTING.md), keep each pull request to one skill, and make sure `python3 scripts/validate.py` passes.
 
-## 🙏 Credits
-
-Workflow ideas such as interviewing first, test-driven loops and handoffs build on well-known practices, including the MIT-licensed [mattpocock/skills](https://github.com/mattpocock/skills). All text here is original.
-
 ## 📜 License
 
 MIT. See [LICENSE](LICENSE).
