@@ -1,0 +1,14 @@
+---
+description: Apply the skills in skills/ when planning, building, reviewing or launching
+alwaysApply: false
+---
+
+# Skills
+
+Skills live in `skills/<category>/<name>/SKILL.md`.
+
+- Unsure where to start: apply `skills/workflow/which-skill`.
+- New feature: `interview-me`, `write-the-spec`, `split-into-steps`, `build-in-slices`.
+- Before approving a change: `two-axis-review`.
+- Touching security, testing, a database or a language: read the matching skill first.
+- Tick the skill's `CHECKLIST.md` before calling the work done.

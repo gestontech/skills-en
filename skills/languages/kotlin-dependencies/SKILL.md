@@ -1,0 +1,20 @@
+---
+name: kotlin-dependencies
+description: "Manage Kotlin dependencies. Category: Language-specific practices."
+---
+
+# kotlin-dependencies
+
+## When to use
+Manage Kotlin dependencies.
+
+## Rules
+1. Manage dependencies with Gradle with version catalogs.
+2. Commit the lock file or pinned versions.
+3. Audit with OWASP Dependency-Check in CI.
+4. Remove unused packages and update on a schedule.
+
+## Go further
+- [Checklist](CHECKLIST.md)
+- [Example](EXAMPLE.md)
+- [Evals](EVALS.md)
